@@ -40,7 +40,7 @@ async def initialize_adk_model():
     # Based on the notebook, it seems the API key is set as an environment variable.
     agent = LlmAgent(
         name="helpful_assistant",
-        model="gemini-2.0-flash",  # Changed to gemini-1.5-pro as it's more robust, user can change to flash-lite if preferred.
+        model="gemini-3.5-flash",  # Changed to gemini-1.5-pro as it's more robust, user can change to flash-lite if preferred.
         description="An agent specialized in generating analyses and description for the code.",
         instruction="""you are an expert high level programmer that can improve code quality and suggest expansions for descriptions and scores 
         of a code module or a complete project, mainly the suggestions are in the following:
