@@ -1,0 +1,20 @@
+************* Module llm_adk_agent_module
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:35:0: C0301: Line too long (123/100) (line-too-long)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:39:0: C0301: Line too long (105/100) (line-too-long)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:43:0: C0301: Line too long (127/100) (line-too-long)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:45:143: C0303: Trailing whitespace (trailing-whitespace)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:45:0: C0301: Line too long (143/100) (line-too-long)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:64:0: C0303: Trailing whitespace (trailing-whitespace)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:81:0: C0303: Trailing whitespace (trailing-whitespace)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:96:0: C0301: Line too long (186/100) (line-too-long)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:85:0: C0116: Missing function or method docstring (missing-function-docstring)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:103:11: W0718: Catching too general exception Exception (broad-exception-caught)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:96:8: W0612: Unused variable 'response_text' (unused-variable)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:8:0: C0411: standard import "asyncio" should be placed before third party imports "dotenv.load_dotenv", "google.adk.agents.LlmAgent", "google.adk.runners.InMemoryRunner", "google.adk.tools.FunctionTool", "google.adk.tools.mcp_tool.mcp_session_manager.StreamableHTTPServerParams", "google.adk.tools.mcp_tool.mcp_toolset.MCPToolset" (wrong-import-order)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:6:0: W0611: Unused StreamableHTTPServerParams imported from google.adk.tools.mcp_tool.mcp_session_manager (unused-import)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py:7:0: W0611: Unused MCPToolset imported from google.adk.tools.mcp_tool.mcp_toolset (unused-import)
+
+------------------------------------------------------------------
+Your code has been rated at 7.00/10 (previous run: 7.00/10, +0.00)
+

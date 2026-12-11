@@ -1,0 +1,162 @@
+{
+  "target": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+  "selected_rules": [
+    "D"
+  ],
+  "ruff_exit_code": 1,
+  "violation_count": 6,
+  "rule_counts": {
+    "D": 6
+  },
+  "ruff_score": 70.0,
+  "findings": [
+    {
+      "cell": null,
+      "code": "D100",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public module",
+      "name": "undocumented-public-module",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 66,
+        "row": 26
+      },
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 26
+      },
+      "message": "First line of docstring should be in imperative mood: \"Initializes the Google ADK LLM agent with Gemini model.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 26,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D212",
+      "end_location": {
+        "column": 8,
+        "row": 77
+      },
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 5,
+              "row": 70
+            },
+            "location": {
+              "column": 8,
+              "row": 69
+            }
+          }
+        ],
+        "message": "Remove whitespace after opening quotes"
+      },
+      "location": {
+        "column": 5,
+        "row": 69
+      },
+      "message": "Multi-line docstring summary should start at the first line",
+      "name": "multi-line-summary-first-line",
+      "noqa_row": 77,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 77
+      },
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 69
+      },
+      "message": "First line of docstring should be in imperative mood: \"Generates a response from the Google ADK LLM agent based on the given prompt.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 77,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 12,
+        "row": 75
+      },
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 77
+            },
+            "location": {
+              "column": 1,
+              "row": 77
+            }
+          }
+        ],
+        "message": "Add blank line after \"Returns\""
+      },
+      "location": {
+        "column": 5,
+        "row": 75
+      },
+      "message": "Missing blank line after last section (\"Returns\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 77,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D103",
+      "end_location": {
+        "column": 15,
+        "row": 85
+      },
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+      "fix": null,
+      "location": {
+        "column": 11,
+        "row": 85
+      },
+      "message": "Missing docstring in public function",
+      "name": "undocumented-public-function",
+      "noqa_row": 85,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+    }
+  ],
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 66,\n      \"row\": 26\n    },\n    \"filename\": \"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 26\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Initializes the Google ADK LLM agent with Gemini model.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 26,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D212\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 77\n    },\n    \"filename\": \"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 70\n          },\n          \"location\": {\n            \"column\": 8,\n            \"row\": 69\n          }\n        }\n      ],\n      \"message\": \"Remove whitespace after opening quotes\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 69\n    },\n    \"message\": \"Multi-line docstring summary should start at the first line\",\n    \"name\": \"multi-line-summary-first-line\",\n    \"noqa_row\": 77,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/multi-line-summary-first-line\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 77\n    },\n    \"filename\": \"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 69\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Generates a response from the Google ADK LLM agent based on the given prompt.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 77,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 12,\n      \"row\": 75\n    },\n    \"filename\": \"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 77\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 77\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Returns\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 75\n    },\n    \"message\": \"Missing blank line after last section (\\\"Returns\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 77,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D103\",\n    \"end_location\": {\n      \"column\": 15,\n      \"row\": 85\n    },\n    \"filename\": \"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 11,\n      \"row\": 85\n    },\n    \"message\": \"Missing docstring in public function\",\n    \"name\": \"undocumented-public-function\",\n    \"noqa_row\": 85,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-function\"\n  }\n]",
+  "ruff_error": "\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`incorrect-blank-line-before-class` (D203) and `blank-line-before-class` (D211) are incompatible. Ignoring `incorrect-blank-line-before-class`.\u001b[0m\n\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`multi-line-summary-first-line` (D212) and `multi-line-summary-second-line` (D213) are incompatible. Ignoring `multi-line-summary-second-line`.\u001b[0m\n"
+}

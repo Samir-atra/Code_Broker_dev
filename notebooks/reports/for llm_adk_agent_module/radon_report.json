@@ -1,0 +1,42 @@
+{
+  "maintainability": {
+    "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py": {
+      "mi": 79.1268636345854,
+      "rank": "A"
+    }
+  },
+  "complexity": {
+    "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py": [
+      {
+        "type": "function",
+        "rank": "A",
+        "lineno": 25,
+        "name": "initialize_adk_model",
+        "complexity": 3,
+        "endline": 65,
+        "col_offset": 0,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "lineno": 85,
+        "name": "main",
+        "complexity": 3,
+        "endline": 104,
+        "col_offset": 0,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "lineno": 68,
+        "name": "generate_adk_response",
+        "complexity": 1,
+        "endline": 82,
+        "col_offset": 0,
+        "closures": []
+      }
+    ]
+  }
+}

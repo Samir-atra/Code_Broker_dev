@@ -1,0 +1,34 @@
+{
+  "target_path": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+  "target_files": [
+    "llm_adk_agent_module.py"
+  ],
+  "gemini_model": "gemini-3.5-flash-lite",
+  "quality_judge_model": "gemini-3.5-flash-lite",
+  "seed": 42,
+  "retry_options": {
+    "attempts": 10,
+    "initial_delay": 2.0,
+    "max_delay": 60.0,
+    "exp_base": 2.0,
+    "jitter": 1.0,
+    "http_status_codes": [
+      408,
+      429,
+      500,
+      502,
+      503,
+      504
+    ]
+  },
+  "run_llm_quality_judge": true,
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "pylint": "pylint 4.0.3\nastroid 4.0.2\nPython 3.14.0 | packaged by Anaconda, Inc. | (main, Oct 22 2025, 09:06:03) [GCC 11.2.0]",
+    "mypy": "mypy 2.4.1 (compiled: yes)",
+    "bandit": "bandit 1.9.4\n  python version = 3.14.0 | packaged by Anaconda, Inc. | (main, Oct 22 2025, 09:06:03) [GCC 11.2.0]",
+    "radon": "6.0.1",
+    "vulture": "vulture 2.16",
+    "pytest": "pytest 9.0.2"
+  }
+}

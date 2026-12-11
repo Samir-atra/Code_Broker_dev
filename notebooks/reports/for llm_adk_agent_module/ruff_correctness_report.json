@@ -1,0 +1,144 @@
+{
+  "target": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+  "selected_rules": [
+    "F",
+    "B",
+    "BLE",
+    "PERF"
+  ],
+  "ruff_exit_code": 1,
+  "violation_count": 4,
+  "rule_counts": {
+    "BLE": 1,
+    "F": 3
+  },
+  "ruff_score": 80.0,
+  "findings": [
+    {
+      "cell": null,
+      "code": "F401",
+      "end_location": {
+        "column": 85,
+        "row": 6
+      },
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 1,
+              "row": 7
+            },
+            "location": {
+              "column": 1,
+              "row": 6
+            }
+          }
+        ],
+        "message": "Remove unused import: `google.adk.tools.mcp_tool.mcp_session_manager.StreamableHTTPServerParams`"
+      },
+      "location": {
+        "column": 59,
+        "row": 6
+      },
+      "message": "`google.adk.tools.mcp_tool.mcp_session_manager.StreamableHTTPServerParams` imported but unused",
+      "name": "unused-import",
+      "noqa_row": 6,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-import"
+    },
+    {
+      "cell": null,
+      "code": "F401",
+      "end_location": {
+        "column": 61,
+        "row": 7
+      },
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 1,
+              "row": 8
+            },
+            "location": {
+              "column": 1,
+              "row": 7
+            }
+          }
+        ],
+        "message": "Remove unused import: `google.adk.tools.mcp_tool.mcp_toolset.MCPToolset`"
+      },
+      "location": {
+        "column": 51,
+        "row": 7
+      },
+      "message": "`google.adk.tools.mcp_tool.mcp_toolset.MCPToolset` imported but unused",
+      "name": "unused-import",
+      "noqa_row": 7,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-import"
+    },
+    {
+      "cell": null,
+      "code": "F841",
+      "end_location": {
+        "column": 22,
+        "row": 96
+      },
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 25,
+              "row": 96
+            },
+            "location": {
+              "column": 9,
+              "row": 96
+            }
+          }
+        ],
+        "message": "Remove assignment to unused variable `response_text`"
+      },
+      "location": {
+        "column": 9,
+        "row": 96
+      },
+      "message": "Local variable `response_text` is assigned to but never used",
+      "name": "unused-variable",
+      "noqa_row": 96,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+    },
+    {
+      "cell": null,
+      "code": "BLE001",
+      "end_location": {
+        "column": 21,
+        "row": 103
+      },
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py",
+      "fix": null,
+      "location": {
+        "column": 12,
+        "row": 103
+      },
+      "message": "Do not catch blind exception: `Exception`",
+      "name": "blind-except",
+      "noqa_row": 103,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/blind-except"
+    }
+  ],
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"F401\",\n    \"end_location\": {\n      \"column\": 85,\n      \"row\": 6\n    },\n    \"filename\": \"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 1,\n            \"row\": 7\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 6\n          }\n        }\n      ],\n      \"message\": \"Remove unused import: `google.adk.tools.mcp_tool.mcp_session_manager.StreamableHTTPServerParams`\"\n    },\n    \"location\": {\n      \"column\": 59,\n      \"row\": 6\n    },\n    \"message\": \"`google.adk.tools.mcp_tool.mcp_session_manager.StreamableHTTPServerParams` imported but unused\",\n    \"name\": \"unused-import\",\n    \"noqa_row\": 6,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-import\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"F401\",\n    \"end_location\": {\n      \"column\": 61,\n      \"row\": 7\n    },\n    \"filename\": \"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 1,\n            \"row\": 8\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 7\n          }\n        }\n      ],\n      \"message\": \"Remove unused import: `google.adk.tools.mcp_tool.mcp_toolset.MCPToolset`\"\n    },\n    \"location\": {\n      \"column\": 51,\n      \"row\": 7\n    },\n    \"message\": \"`google.adk.tools.mcp_tool.mcp_toolset.MCPToolset` imported but unused\",\n    \"name\": \"unused-import\",\n    \"noqa_row\": 7,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-import\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"F841\",\n    \"end_location\": {\n      \"column\": 22,\n      \"row\": 96\n    },\n    \"filename\": \"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 25,\n            \"row\": 96\n          },\n          \"location\": {\n            \"column\": 9,\n            \"row\": 96\n          }\n        }\n      ],\n      \"message\": \"Remove assignment to unused variable `response_text`\"\n    },\n    \"location\": {\n      \"column\": 9,\n      \"row\": 96\n    },\n    \"message\": \"Local variable `response_text` is assigned to but never used\",\n    \"name\": \"unused-variable\",\n    \"noqa_row\": 96,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-variable\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"BLE001\",\n    \"end_location\": {\n      \"column\": 21,\n      \"row\": 103\n    },\n    \"filename\": \"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/llm_adk_agent_module.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 12,\n      \"row\": 103\n    },\n    \"message\": \"Do not catch blind exception: `Exception`\",\n    \"name\": \"blind-except\",\n    \"noqa_row\": 103,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/blind-except\"\n  }\n]",
+  "ruff_error": ""
+}
