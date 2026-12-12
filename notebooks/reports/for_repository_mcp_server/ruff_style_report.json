@@ -1,0 +1,181 @@
+{
+  "target": "/tmp/tmpl902ebah",
+  "selected_rules": [
+    "D"
+  ],
+  "ruff_exit_code": 1,
+  "violation_count": 7,
+  "rule_counts": {
+    "D": 7
+  },
+  "ruff_score": 65.0,
+  "findings": [
+    {
+      "cell": null,
+      "code": "D100",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/tmp/tmpl902ebah/my_mcp_server/app.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public module",
+      "name": "undocumented-public-module",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    },
+    {
+      "cell": null,
+      "code": "D104",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/tmp/tmpl902ebah/my_mcp_server/tools/__init__.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public package",
+      "name": "undocumented-public-package",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-package"
+    },
+    {
+      "cell": null,
+      "code": "D100",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/tmp/tmpl902ebah/my_mcp_server/tools/csv_reader.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public module",
+      "name": "undocumented-public-module",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    },
+    {
+      "cell": null,
+      "code": "D212",
+      "end_location": {
+        "column": 8,
+        "row": 11
+      },
+      "filename": "/tmp/tmpl902ebah/my_mcp_server/tools/csv_reader.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 5,
+              "row": 7
+            },
+            "location": {
+              "column": 8,
+              "row": 6
+            }
+          }
+        ],
+        "message": "Remove whitespace after opening quotes"
+      },
+      "location": {
+        "column": 5,
+        "row": 6
+      },
+      "message": "Multi-line docstring summary should start at the first line",
+      "name": "multi-line-summary-first-line",
+      "noqa_row": 11,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 11
+      },
+      "filename": "/tmp/tmpl902ebah/my_mcp_server/tools/csv_reader.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 6
+      },
+      "message": "First line of docstring should be in imperative mood: \"Reads a CSV file and returns its contents as a JSON array of rows.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 11,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 9
+      },
+      "filename": "/tmp/tmpl902ebah/my_mcp_server/tools/csv_reader.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 11
+            },
+            "location": {
+              "column": 1,
+              "row": 11
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 9
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 11,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D100",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/tmp/tmpl902ebah/my_mcp_server/tools/pylinter.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public module",
+      "name": "undocumented-public-module",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    }
+  ],
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpl902ebah/my_mcp_server/app.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D104\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpl902ebah/my_mcp_server/tools/__init__.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public package\",\n    \"name\": \"undocumented-public-package\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-package\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpl902ebah/my_mcp_server/tools/csv_reader.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D212\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 11\n    },\n    \"filename\": \"/tmp/tmpl902ebah/my_mcp_server/tools/csv_reader.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 7\n          },\n          \"location\": {\n            \"column\": 8,\n            \"row\": 6\n          }\n        }\n      ],\n      \"message\": \"Remove whitespace after opening quotes\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 6\n    },\n    \"message\": \"Multi-line docstring summary should start at the first line\",\n    \"name\": \"multi-line-summary-first-line\",\n    \"noqa_row\": 11,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/multi-line-summary-first-line\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 11\n    },\n    \"filename\": \"/tmp/tmpl902ebah/my_mcp_server/tools/csv_reader.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 6\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Reads a CSV file and returns its contents as a JSON array of rows.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 11,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 9\n    },\n    \"filename\": \"/tmp/tmpl902ebah/my_mcp_server/tools/csv_reader.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 11\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 11\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 9\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 11,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpl902ebah/my_mcp_server/tools/pylinter.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  }\n]",
+  "ruff_error": "\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`incorrect-blank-line-before-class` (D203) and `blank-line-before-class` (D211) are incompatible. Ignoring `incorrect-blank-line-before-class`.\u001b[0m\n\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`multi-line-summary-first-line` (D212) and `multi-line-summary-second-line` (D213) are incompatible. Ignoring `multi-line-summary-second-line`.\u001b[0m\n"
+}

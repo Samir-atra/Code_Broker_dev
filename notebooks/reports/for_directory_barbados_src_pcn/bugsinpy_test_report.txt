@@ -1,0 +1,17 @@
+[33ms[0m[31mF[0m[31m                                                                       [100%][0m
+=================================== FAILURES ===================================
+[31m[1m_________________ TestSubmissionFormat.test_sample_submission __________________[0m
+[1m[31m../../../../../competitions/arc_prize_2025_dev/src/dataset/test_submission_format.py[0m:60: in assert_submission_format
+    [0m[94mwith[39;49;00m [96mopen[39;49;00m(file_path, [33m'[39;49;00m[33mr[39;49;00m[33m'[39;49;00m) [94mas[39;49;00m f:[90m[39;49;00m
+         ^^^^^^^^^^^^^^^^^^^^[90m[39;49;00m
+[1m[31mE   FileNotFoundError: [Errno 2] No such file or directory: '/home/samer/Desktop/competitions/arc_prize_2025_dev/submissions/submission_5.json'[0m
+
+[33mDuring handling of the above exception, another exception occurred:[0m
+[1m[31m../../../../../competitions/arc_prize_2025_dev/src/dataset/test_submission_format.py[0m:108: in test_sample_submission
+    [0m[96mself[39;49;00m.assert_submission_format(sample_file)[90m[39;49;00m
+[1m[31m../../../../../competitions/arc_prize_2025_dev/src/dataset/test_submission_format.py[0m:63: in assert_submission_format
+    [0m[96mself[39;49;00m.fail([33mf[39;49;00m[33m"[39;49;00m[33mFile not found: [39;49;00m[33m{[39;49;00mfile_path[33m}[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+[1m[31mE   AssertionError: File not found: /home/samer/Desktop/competitions/arc_prize_2025_dev/submissions/submission_5.json[0m
+[36m[1m=========================== short test summary info ============================[0m
+[31mFAILED[0m ../../../../../competitions/arc_prize_2025_dev/src/dataset/test_submission_format.py::[1mTestSubmissionFormat::test_sample_submission[0m - AssertionError: File not found: /home/samer/Desktop/competitions/arc_prize_...
+[31m[31m[1m1 failed[0m, [33m1 skipped[0m[31m in 0.23s[0m[0m

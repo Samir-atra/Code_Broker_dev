@@ -1,0 +1,373 @@
+{
+  "maintainability": {
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/keras_traffic.py": {
+      "mi": 49.131076405196254,
+      "rank": "A"
+    },
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py": {
+      "mi": 26.01602747874468,
+      "rank": "A"
+    }
+  },
+  "complexity": {
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/keras_traffic.py": [
+      {
+        "type": "function",
+        "rank": "B",
+        "complexity": 7,
+        "name": "main",
+        "lineno": 158,
+        "col_offset": 0,
+        "endline": 287,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "B",
+        "complexity": 6,
+        "name": "create_raw_sequences",
+        "lineno": 41,
+        "col_offset": 0,
+        "endline": 79,
+        "closures": [
+          {
+            "type": "function",
+            "rank": "A",
+            "complexity": 2,
+            "name": "make_seqs",
+            "lineno": 61,
+            "col_offset": 12,
+            "endline": 67,
+            "closures": []
+          }
+        ]
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "complexity": 1,
+        "name": "build_model",
+        "lineno": 82,
+        "col_offset": 0,
+        "endline": 127,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "complexity": 1,
+        "name": "build_lstm_model",
+        "lineno": 130,
+        "col_offset": 0,
+        "endline": 155,
+        "closures": []
+      }
+    ],
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py": [
+      {
+        "type": "method",
+        "rank": "C",
+        "complexity": 18,
+        "name": "fit",
+        "lineno": 367,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 476,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "B",
+        "complexity": 8,
+        "name": "main",
+        "lineno": 501,
+        "col_offset": 0,
+        "endline": 623,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "B",
+        "complexity": 6,
+        "name": "create_raw_sequences",
+        "lineno": 102,
+        "col_offset": 0,
+        "endline": 146,
+        "closures": [
+          {
+            "type": "function",
+            "rank": "A",
+            "complexity": 2,
+            "name": "make_seqs",
+            "lineno": 122,
+            "col_offset": 12,
+            "endline": 128,
+            "closures": []
+          }
+        ]
+      },
+      {
+        "type": "class",
+        "rank": "A",
+        "complexity": 5,
+        "name": "PCNClassifier",
+        "lineno": 149,
+        "col_offset": 0,
+        "endline": 498,
+        "methods": [
+          {
+            "type": "method",
+            "rank": "A",
+            "complexity": 3,
+            "name": "__init__",
+            "lineno": 159,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 215,
+            "closures": []
+          },
+          {
+            "type": "method",
+            "rank": "A",
+            "complexity": 1,
+            "name": "_relu",
+            "lineno": 217,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 218,
+            "closures": []
+          },
+          {
+            "type": "method",
+            "rank": "A",
+            "complexity": 1,
+            "name": "_relu_deriv",
+            "lineno": 220,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 221,
+            "closures": []
+          },
+          {
+            "type": "method",
+            "rank": "A",
+            "complexity": 1,
+            "name": "_softmax",
+            "lineno": 223,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 226,
+            "closures": []
+          },
+          {
+            "type": "method",
+            "rank": "A",
+            "complexity": 2,
+            "name": "_batch_norm",
+            "lineno": 228,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 244,
+            "closures": []
+          },
+          {
+            "type": "method",
+            "rank": "A",
+            "complexity": 5,
+            "name": "_forward",
+            "lineno": 246,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 280,
+            "closures": []
+          },
+          {
+            "type": "method",
+            "rank": "A",
+            "complexity": 5,
+            "name": "_backward",
+            "lineno": 282,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 336,
+            "closures": []
+          },
+          {
+            "type": "method",
+            "rank": "A",
+            "complexity": 4,
+            "name": "_adam_update",
+            "lineno": 338,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 365,
+            "closures": []
+          },
+          {
+            "type": "method",
+            "rank": "C",
+            "complexity": 18,
+            "name": "fit",
+            "lineno": 367,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 476,
+            "closures": []
+          },
+          {
+            "type": "method",
+            "rank": "A",
+            "complexity": 2,
+            "name": "predict",
+            "lineno": 478,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 487,
+            "closures": []
+          },
+          {
+            "type": "method",
+            "rank": "A",
+            "complexity": 2,
+            "name": "predict_proba",
+            "lineno": 489,
+            "classname": "PCNClassifier",
+            "col_offset": 4,
+            "endline": 498,
+            "closures": []
+          }
+        ]
+      },
+      {
+        "type": "method",
+        "rank": "A",
+        "complexity": 5,
+        "name": "_forward",
+        "lineno": 246,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 280,
+        "closures": []
+      },
+      {
+        "type": "method",
+        "rank": "A",
+        "complexity": 5,
+        "name": "_backward",
+        "lineno": 282,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 336,
+        "closures": []
+      },
+      {
+        "type": "method",
+        "rank": "A",
+        "complexity": 4,
+        "name": "_adam_update",
+        "lineno": 338,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 365,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "complexity": 3,
+        "name": "get_features_and_labels",
+        "lineno": 25,
+        "col_offset": 0,
+        "endline": 89,
+        "closures": []
+      },
+      {
+        "type": "method",
+        "rank": "A",
+        "complexity": 3,
+        "name": "__init__",
+        "lineno": 159,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 215,
+        "closures": []
+      },
+      {
+        "type": "method",
+        "rank": "A",
+        "complexity": 2,
+        "name": "_batch_norm",
+        "lineno": 228,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 244,
+        "closures": []
+      },
+      {
+        "type": "method",
+        "rank": "A",
+        "complexity": 2,
+        "name": "predict",
+        "lineno": 478,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 487,
+        "closures": []
+      },
+      {
+        "type": "method",
+        "rank": "A",
+        "complexity": 2,
+        "name": "predict_proba",
+        "lineno": 489,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 498,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "complexity": 1,
+        "name": "identify_blocks",
+        "lineno": 92,
+        "col_offset": 0,
+        "endline": 99,
+        "closures": []
+      },
+      {
+        "type": "method",
+        "rank": "A",
+        "complexity": 1,
+        "name": "_relu",
+        "lineno": 217,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 218,
+        "closures": []
+      },
+      {
+        "type": "method",
+        "rank": "A",
+        "complexity": 1,
+        "name": "_relu_deriv",
+        "lineno": 220,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 221,
+        "closures": []
+      },
+      {
+        "type": "method",
+        "rank": "A",
+        "complexity": 1,
+        "name": "_softmax",
+        "lineno": 223,
+        "classname": "PCNClassifier",
+        "col_offset": 4,
+        "endline": 226,
+        "closures": []
+      }
+    ]
+  }
+}

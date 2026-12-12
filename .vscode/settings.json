@@ -1,0 +1,14 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.jj": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/sn-article.aux": true,
+        "**/sn-article.log": true,
+        "**/sn-article.gz": true,
+        "**/sn-article.out": true
+    }
+}

@@ -1,0 +1,7 @@
+************* Module code_broker.agents
+/tmp/tmpd4gc3c9v/src/code_broker/agents.py:116:0: C0304: Final newline missing (missing-final-newline)
+/tmp/tmpd4gc3c9v/src/code_broker/agents.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+
+-----------------------------------
+Your code has been rated at 8.18/10
+

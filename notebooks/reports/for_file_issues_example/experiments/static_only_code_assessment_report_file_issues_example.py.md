@@ -1,0 +1,225 @@
+# Code Assessment Report
+
+## 1. Code Description
+### Overview
+This deterministic baseline reports directly on the configured target using static analysis tools. It does not use a language model to infer code intent.
+
+### Component Breakdown
+The assessed target contains 1 source file(s). Tool-specific evidence is listed below.
+
+### Functionality Summary
+Static analyzers provide reproducible diagnostics but cannot fully establish runtime behavior or developer intent.
+
+## 2. Code Correctness Assessment
+### Functionality & Type Safety
+Score: Not scored: required analyzer output is unavailable or invalid.. When available, this transparent heuristic uses Ruff correctness findings, Mypy errors, and Bandit severity counts.
+
+### Security
+Bandit output is reported below. A missing or unavailable scanner is not treated as evidence that the target is secure.
+
+### Ruff Correctness Findings
+Ruff F/B/BLE/PERF findings are reported below without semantic interpretation.
+
+### Resource Efficiency
+Radon complexity output is reported below; static complexity is not equivalent to measured runtime performance.
+
+### Test Coverage
+Pytest output is reported below when a test target is available.
+
+### Overall Correctness Score
+**Not scored: required analyzer output is unavailable or invalid.**
+
+## 3. Code Style Assessment
+### Readability
+Static style and documentation diagnostics are reported below.
+
+### Maintainability
+Radon maintainability and complexity output is reported below.
+
+### Linting
+Pylint and Ruff style output is reported below.
+
+### Unused Code
+Vulture output is reported below.
+
+### Documentation/API
+Griffe output is reported below.
+
+### Best Practices
+This baseline cannot reliably judge architectural intent or the practicality of recommendations without semantic reasoning.
+
+### Overall Style Score
+**Not scored: required analyzer output is unavailable or invalid.**
+
+## 4. Suggested Improvements
+### Functionality & Correctness
+Review every non-empty diagnostic below, verify it against the source, and add or update tests for confirmed issues.
+
+### Code Style & Quality
+Address confirmed lint, documentation, complexity, and unused-code findings according to project conventions.
+
+### Best Practices
+Combine these deterministic results with human review before making architectural changes.
+
+## Static Diagnostics
+### Tool execution summary
+| Tool | Status | Exit code |
+|---|---|---:|
+| ruff_correctness | ok | 0 |
+| ruff_style | ok | 0 |
+| pylint | error | 12 |
+| mypy | ok | 0 |
+| bandit | ok | 1 |
+| radon_mi | ok | 0 |
+| radon_cc | ok | 0 |
+| vulture | error | 3 |
+| pytest | not_applicable | None |
+| griffe | error | n/a |
+
+Status counts: {'ok': 6, 'error': 3, 'timeout': 0, 'unavailable': 0, 'not_applicable': 1}. A failed, missing, or inapplicable check is not evidence of zero findings.
+
+#### ruff_correctness
+```text
+[]
+```
+
+#### ruff_style
+```text
+[]
+```
+
+#### pylint
+```text
+Tool error: unknown error
+```
+
+#### mypy
+```text
+
+
+```
+
+#### bandit
+```text
+{
+  "errors": [],
+  "generated_at": "2026-12-12T10:54:16Z",
+  "metrics": {
+    "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py": {
+      "CONFIDENCE.HIGH": 2,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 1,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 1,
+      "SEVERITY.LOW": 1,
+      "SEVERITY.MEDIUM": 1,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 71,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "_totals": {
+      "CONFIDENCE.HIGH": 2,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 1,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 1,
+      "SEVERITY.LOW": 1,
+      "SEVERITY.MEDIUM": 1,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 71,
+      "nosec": 0,
+      "skipped_tests": 0
+    }
+  },
+  "results": [
+    {
+      "code": "11     \"\"\"Demonstrate why credentials should not be embedded in source.\"\"\"\n12     password = \"example-only-not-a-real-secret\"\n13     return password\n",
+      "col_offset": 15,
+      "end_col_offset": 47,
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 259,
+        "link": "https://cwe.mitre.org/data/definitions/259.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Possible hardcoded password: 'example-only-not-a-real-secret'",
+      "line_number": 12,
+      "line_range": [
+        12
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html",
+      "test_id": "B105",
+      "test_name": "hardcoded_password_string"
+    },
+    {
+      "code": "17     \"\"\"Demonstrate a weak digest; do not use it for security decisions.\"\"\"\n18     return hashlib.md5(b\"fixed demonstration value\").hexdigest()\n19 \n",
+      "col_offset": 11,
+      "end_col_offset": 52,
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 327,
+        "link": "https://cwe.mitre.org/data/definitions/327.html"
+      },
+      "issue_severity": "HIGH",
+      "issue_text": "Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "line_number": 18,
+      "line_range": [
+        18
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html",
+      "test_id": "B324",
+      "test_name": "hashlib"
+    },
+    {
+      "code": "22     \"\"\"Demonstrate eval on a fixed expression, not on external input.\"\"\"\n23     return eval(\"1 + 1\")\n24 \n",
+      "col_offset": 11,
+      "end_col_offset": 24,
+      "filename": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 78,
+        "link": "https://cwe.mitre.org/data/definitions/78.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "line_number": 23,
+      "line_range": [
+        23
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b307-eval",
+      "test_id": "B307",
+      "test_name": "blacklist"
+    }
+  ]
+}
+```
+
+#### radon_mi
+```text
+{"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py": {"mi": 52.01609601614499, "rank": "A"}}
+
+```
+
+#### radon_cc
+```text
+{"/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py": [{"type": "function", "rank": "D", "lineno": 26, "endline": 81, "col_offset": 0, "complexity": 27, "name": "classify_value", "closures": []}, {"type": "function", "rank": "A", "lineno": 10, "endline": 13, "col_offset": 0, "complexity": 1, "name": "use_placeholder_password", "closures": []}, {"type": "function", "rank": "A", "lineno": 16, "endline": 18, "col_offset": 0, "complexity": 1, "name": "use_weak_digest", "closures": []}, {"type": "function", "rank": "A", "lineno": 21, "endline": 23, "col_offset": 0, "complexity": 1, "name": "evaluate_fixed_expression", "closures": []}]}
+
+```
+
+#### vulture
+```text
+Tool error: unknown error
+```
+
+#### pytest
+```text
+Unavailable: No test_*.py files found under the target root.
+```
+
+#### griffe
+```text
+Tool error: Griffe could not complete inspection: Could not resolve alias issues_example.hashlib pointing at hashlib (in /home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py:7)
+```

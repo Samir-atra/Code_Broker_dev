@@ -1,0 +1,52 @@
+{
+  "maintainability": {
+    "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py": {
+      "mi": 52.01609601614499,
+      "rank": "A"
+    }
+  },
+  "complexity": {
+    "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py": [
+      {
+        "type": "function",
+        "rank": "D",
+        "name": "classify_value",
+        "complexity": 27,
+        "endline": 81,
+        "col_offset": 0,
+        "lineno": 26,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "name": "use_placeholder_password",
+        "complexity": 1,
+        "endline": 13,
+        "col_offset": 0,
+        "lineno": 10,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "name": "use_weak_digest",
+        "complexity": 1,
+        "endline": 18,
+        "col_offset": 0,
+        "lineno": 16,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "name": "evaluate_fixed_expression",
+        "complexity": 1,
+        "endline": 23,
+        "col_offset": 0,
+        "lineno": 21,
+        "closures": []
+      }
+    ]
+  }
+}

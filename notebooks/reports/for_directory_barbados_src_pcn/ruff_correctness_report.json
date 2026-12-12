@@ -1,0 +1,451 @@
+{
+  "target": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+  "selected_rules": [
+    "F",
+    "B",
+    "BLE",
+    "PERF"
+  ],
+  "ruff_exit_code": 1,
+  "violation_count": 12,
+  "rule_counts": {
+    "B": 11,
+    "F": 1
+  },
+  "ruff_score": 40.0,
+  "findings": [
+    {
+      "cell": null,
+      "code": "B007",
+      "end_location": {
+        "column": 14,
+        "row": 109
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "_label",
+            "end_location": {
+              "column": 14,
+              "row": 109
+            },
+            "location": {
+              "column": 9,
+              "row": 109
+            }
+          }
+        ],
+        "message": "Rename unused `label` to `_label`"
+      },
+      "location": {
+        "column": 9,
+        "row": 109
+      },
+      "message": "Loop control variable `label` not used within loop body",
+      "name": "unused-loop-control-variable",
+      "noqa_row": 109,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-loop-control-variable"
+    },
+    {
+      "cell": null,
+      "code": "B007",
+      "end_location": {
+        "column": 17,
+        "row": 112
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "_b_id",
+            "end_location": {
+              "column": 17,
+              "row": 112
+            },
+            "location": {
+              "column": 13,
+              "row": 112
+            }
+          }
+        ],
+        "message": "Rename unused `b_id` to `_b_id`"
+      },
+      "location": {
+        "column": 13,
+        "row": 112
+      },
+      "message": "Loop control variable `b_id` not used within loop body",
+      "name": "unused-loop-control-variable",
+      "noqa_row": 112,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-loop-control-variable"
+    },
+    {
+      "cell": null,
+      "code": "B905",
+      "end_location": {
+        "column": 76,
+        "row": 143
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": ", strict=False",
+            "end_location": {
+              "column": 75,
+              "row": 143
+            },
+            "location": {
+              "column": 75,
+              "row": 143
+            }
+          }
+        ],
+        "message": "Add explicit value for parameter `strict=`"
+      },
+      "location": {
+        "column": 59,
+        "row": 143
+      },
+      "message": "`zip()` without an explicit `strict=` parameter",
+      "name": "zip-without-explicit-strict",
+      "noqa_row": 143,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/zip-without-explicit-strict"
+    },
+    {
+      "cell": null,
+      "code": "B905",
+      "end_location": {
+        "column": 72,
+        "row": 144
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": ", strict=False",
+            "end_location": {
+              "column": 71,
+              "row": 144
+            },
+            "location": {
+              "column": 71,
+              "row": 144
+            }
+          }
+        ],
+        "message": "Add explicit value for parameter `strict=`"
+      },
+      "location": {
+        "column": 55,
+        "row": 144
+      },
+      "message": "`zip()` without an explicit `strict=` parameter",
+      "name": "zip-without-explicit-strict",
+      "noqa_row": 144,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/zip-without-explicit-strict"
+    },
+    {
+      "cell": null,
+      "code": "B006",
+      "end_location": {
+        "column": 61,
+        "row": 159
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "None",
+            "end_location": {
+              "column": 61,
+              "row": 159
+            },
+            "location": {
+              "column": 47,
+              "row": 159
+            }
+          },
+          {
+            "content": "        if hidden_dims is None:\n            hidden_dims = [256, 128, 64]\n",
+            "end_location": {
+              "column": 1,
+              "row": 163
+            },
+            "location": {
+              "column": 1,
+              "row": 163
+            }
+          }
+        ],
+        "message": "Replace with `None`; initialize within function"
+      },
+      "location": {
+        "column": 47,
+        "row": 159
+      },
+      "message": "Do not use mutable data structures for argument defaults",
+      "name": "mutable-argument-default",
+      "noqa_row": 159,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/mutable-argument-default"
+    },
+    {
+      "cell": null,
+      "code": "F841",
+      "end_location": {
+        "column": 31,
+        "row": 324
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 34,
+              "row": 324
+            },
+            "location": {
+              "column": 25,
+              "row": 324
+            }
+          }
+        ],
+        "message": "Remove assignment to unused variable `x_norm`"
+      },
+      "location": {
+        "column": 25,
+        "row": 324
+      },
+      "message": "Local variable `x_norm` is assigned to but never used",
+      "name": "unused-variable",
+      "noqa_row": 324,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+    },
+    {
+      "cell": null,
+      "code": "B905",
+      "end_location": {
+        "column": 74,
+        "row": 376
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": ", strict=False",
+            "end_location": {
+              "column": 73,
+              "row": 376
+            },
+            "location": {
+              "column": 73,
+              "row": 376
+            }
+          }
+        ],
+        "message": "Add explicit value for parameter `strict=`"
+      },
+      "location": {
+        "column": 54,
+        "row": 376
+      },
+      "message": "`zip()` without an explicit `strict=` parameter",
+      "name": "zip-without-explicit-strict",
+      "noqa_row": 376,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/zip-without-explicit-strict"
+    },
+    {
+      "cell": null,
+      "code": "B905",
+      "end_location": {
+        "column": 56,
+        "row": 517
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": ", strict=False",
+            "end_location": {
+              "column": 55,
+              "row": 517
+            },
+            "location": {
+              "column": 55,
+              "row": 517
+            }
+          }
+        ],
+        "message": "Add explicit value for parameter `strict=`"
+      },
+      "location": {
+        "column": 39,
+        "row": 517
+      },
+      "message": "`zip()` without an explicit `strict=` parameter",
+      "name": "zip-without-explicit-strict",
+      "noqa_row": 517,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/zip-without-explicit-strict"
+    },
+    {
+      "cell": null,
+      "code": "B905",
+      "end_location": {
+        "column": 56,
+        "row": 518
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": ", strict=False",
+            "end_location": {
+              "column": 55,
+              "row": 518
+            },
+            "location": {
+              "column": 55,
+              "row": 518
+            }
+          }
+        ],
+        "message": "Add explicit value for parameter `strict=`"
+      },
+      "location": {
+        "column": 39,
+        "row": 518
+      },
+      "message": "`zip()` without an explicit `strict=` parameter",
+      "name": "zip-without-explicit-strict",
+      "noqa_row": 518,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/zip-without-explicit-strict"
+    },
+    {
+      "cell": null,
+      "code": "B905",
+      "end_location": {
+        "column": 51,
+        "row": 541
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": ", strict=False",
+            "end_location": {
+              "column": 50,
+              "row": 541
+            },
+            "location": {
+              "column": 50,
+              "row": 541
+            }
+          }
+        ],
+        "message": "Add explicit value for parameter `strict=`"
+      },
+      "location": {
+        "column": 30,
+        "row": 541
+      },
+      "message": "`zip()` without an explicit `strict=` parameter",
+      "name": "zip-without-explicit-strict",
+      "noqa_row": 541,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/zip-without-explicit-strict"
+    },
+    {
+      "cell": null,
+      "code": "B007",
+      "end_location": {
+        "column": 17,
+        "row": 577
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "_b_id",
+            "end_location": {
+              "column": 17,
+              "row": 577
+            },
+            "location": {
+              "column": 13,
+              "row": 577
+            }
+          }
+        ],
+        "message": "Rename unused `b_id` to `_b_id`"
+      },
+      "location": {
+        "column": 13,
+        "row": 577
+      },
+      "message": "Loop control variable `b_id` not used within loop body",
+      "name": "unused-loop-control-variable",
+      "noqa_row": 577,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-loop-control-variable"
+    },
+    {
+      "cell": null,
+      "code": "B007",
+      "end_location": {
+        "column": 12,
+        "row": 610
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "_idx",
+            "end_location": {
+              "column": 12,
+              "row": 610
+            },
+            "location": {
+              "column": 9,
+              "row": 610
+            }
+          }
+        ],
+        "message": "Rename unused `idx` to `_idx`"
+      },
+      "location": {
+        "column": 9,
+        "row": 610
+      },
+      "message": "Loop control variable `idx` not used within loop body",
+      "name": "unused-loop-control-variable",
+      "noqa_row": 610,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-loop-control-variable"
+    }
+  ],
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"B007\",\n    \"end_location\": {\n      \"column\": 14,\n      \"row\": 109\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"_label\",\n          \"end_location\": {\n            \"column\": 14,\n            \"row\": 109\n          },\n          \"location\": {\n            \"column\": 9,\n            \"row\": 109\n          }\n        }\n      ],\n      \"message\": \"Rename unused `label` to `_label`\"\n    },\n    \"location\": {\n      \"column\": 9,\n      \"row\": 109\n    },\n    \"message\": \"Loop control variable `label` not used within loop body\",\n    \"name\": \"unused-loop-control-variable\",\n    \"noqa_row\": 109,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-loop-control-variable\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B007\",\n    \"end_location\": {\n      \"column\": 17,\n      \"row\": 112\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"_b_id\",\n          \"end_location\": {\n            \"column\": 17,\n            \"row\": 112\n          },\n          \"location\": {\n            \"column\": 13,\n            \"row\": 112\n          }\n        }\n      ],\n      \"message\": \"Rename unused `b_id` to `_b_id`\"\n    },\n    \"location\": {\n      \"column\": 13,\n      \"row\": 112\n    },\n    \"message\": \"Loop control variable `b_id` not used within loop body\",\n    \"name\": \"unused-loop-control-variable\",\n    \"noqa_row\": 112,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-loop-control-variable\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B905\",\n    \"end_location\": {\n      \"column\": 76,\n      \"row\": 143\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \", strict=False\",\n          \"end_location\": {\n            \"column\": 75,\n            \"row\": 143\n          },\n          \"location\": {\n            \"column\": 75,\n            \"row\": 143\n          }\n        }\n      ],\n      \"message\": \"Add explicit value for parameter `strict=`\"\n    },\n    \"location\": {\n      \"column\": 59,\n      \"row\": 143\n    },\n    \"message\": \"`zip()` without an explicit `strict=` parameter\",\n    \"name\": \"zip-without-explicit-strict\",\n    \"noqa_row\": 143,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/zip-without-explicit-strict\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B905\",\n    \"end_location\": {\n      \"column\": 72,\n      \"row\": 144\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \", strict=False\",\n          \"end_location\": {\n            \"column\": 71,\n            \"row\": 144\n          },\n          \"location\": {\n            \"column\": 71,\n            \"row\": 144\n          }\n        }\n      ],\n      \"message\": \"Add explicit value for parameter `strict=`\"\n    },\n    \"location\": {\n      \"column\": 55,\n      \"row\": 144\n    },\n    \"message\": \"`zip()` without an explicit `strict=` parameter\",\n    \"name\": \"zip-without-explicit-strict\",\n    \"noqa_row\": 144,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/zip-without-explicit-strict\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B006\",\n    \"end_location\": {\n      \"column\": 61,\n      \"row\": 159\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"None\",\n          \"end_location\": {\n            \"column\": 61,\n            \"row\": 159\n          },\n          \"location\": {\n            \"column\": 47,\n            \"row\": 159\n          }\n        },\n        {\n          \"content\": \"        if hidden_dims is None:\\n            hidden_dims = [256, 128, 64]\\n\",\n          \"end_location\": {\n            \"column\": 1,\n            \"row\": 163\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 163\n          }\n        }\n      ],\n      \"message\": \"Replace with `None`; initialize within function\"\n    },\n    \"location\": {\n      \"column\": 47,\n      \"row\": 159\n    },\n    \"message\": \"Do not use mutable data structures for argument defaults\",\n    \"name\": \"mutable-argument-default\",\n    \"noqa_row\": 159,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/mutable-argument-default\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"F841\",\n    \"end_location\": {\n      \"column\": 31,\n      \"row\": 324\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 34,\n            \"row\": 324\n          },\n          \"location\": {\n            \"column\": 25,\n            \"row\": 324\n          }\n        }\n      ],\n      \"message\": \"Remove assignment to unused variable `x_norm`\"\n    },\n    \"location\": {\n      \"column\": 25,\n      \"row\": 324\n    },\n    \"message\": \"Local variable `x_norm` is assigned to but never used\",\n    \"name\": \"unused-variable\",\n    \"noqa_row\": 324,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-variable\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B905\",\n    \"end_location\": {\n      \"column\": 74,\n      \"row\": 376\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \", strict=False\",\n          \"end_location\": {\n            \"column\": 73,\n            \"row\": 376\n          },\n          \"location\": {\n            \"column\": 73,\n            \"row\": 376\n          }\n        }\n      ],\n      \"message\": \"Add explicit value for parameter `strict=`\"\n    },\n    \"location\": {\n      \"column\": 54,\n      \"row\": 376\n    },\n    \"message\": \"`zip()` without an explicit `strict=` parameter\",\n    \"name\": \"zip-without-explicit-strict\",\n    \"noqa_row\": 376,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/zip-without-explicit-strict\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B905\",\n    \"end_location\": {\n      \"column\": 56,\n      \"row\": 517\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \", strict=False\",\n          \"end_location\": {\n            \"column\": 55,\n            \"row\": 517\n          },\n          \"location\": {\n            \"column\": 55,\n            \"row\": 517\n          }\n        }\n      ],\n      \"message\": \"Add explicit value for parameter `strict=`\"\n    },\n    \"location\": {\n      \"column\": 39,\n      \"row\": 517\n    },\n    \"message\": \"`zip()` without an explicit `strict=` parameter\",\n    \"name\": \"zip-without-explicit-strict\",\n    \"noqa_row\": 517,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/zip-without-explicit-strict\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B905\",\n    \"end_location\": {\n      \"column\": 56,\n      \"row\": 518\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \", strict=False\",\n          \"end_location\": {\n            \"column\": 55,\n            \"row\": 518\n          },\n          \"location\": {\n            \"column\": 55,\n            \"row\": 518\n          }\n        }\n      ],\n      \"message\": \"Add explicit value for parameter `strict=`\"\n    },\n    \"location\": {\n      \"column\": 39,\n      \"row\": 518\n    },\n    \"message\": \"`zip()` without an explicit `strict=` parameter\",\n    \"name\": \"zip-without-explicit-strict\",\n    \"noqa_row\": 518,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/zip-without-explicit-strict\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B905\",\n    \"end_location\": {\n      \"column\": 51,\n      \"row\": 541\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \", strict=False\",\n          \"end_location\": {\n            \"column\": 50,\n            \"row\": 541\n          },\n          \"location\": {\n            \"column\": 50,\n            \"row\": 541\n          }\n        }\n      ],\n      \"message\": \"Add explicit value for parameter `strict=`\"\n    },\n    \"location\": {\n      \"column\": 30,\n      \"row\": 541\n    },\n    \"message\": \"`zip()` without an explicit `strict=` parameter\",\n    \"name\": \"zip-without-explicit-strict\",\n    \"noqa_row\": 541,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/zip-without-explicit-strict\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B007\",\n    \"end_location\": {\n      \"column\": 17,\n      \"row\": 577\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"_b_id\",\n          \"end_location\": {\n            \"column\": 17,\n            \"row\": 577\n          },\n          \"location\": {\n            \"column\": 13,\n            \"row\": 577\n          }\n        }\n      ],\n      \"message\": \"Rename unused `b_id` to `_b_id`\"\n    },\n    \"location\": {\n      \"column\": 13,\n      \"row\": 577\n    },\n    \"message\": \"Loop control variable `b_id` not used within loop body\",\n    \"name\": \"unused-loop-control-variable\",\n    \"noqa_row\": 577,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-loop-control-variable\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B007\",\n    \"end_location\": {\n      \"column\": 12,\n      \"row\": 610\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"_idx\",\n          \"end_location\": {\n            \"column\": 12,\n            \"row\": 610\n          },\n          \"location\": {\n            \"column\": 9,\n            \"row\": 610\n          }\n        }\n      ],\n      \"message\": \"Rename unused `idx` to `_idx`\"\n    },\n    \"location\": {\n      \"column\": 9,\n      \"row\": 610\n    },\n    \"message\": \"Loop control variable `idx` not used within loop body\",\n    \"name\": \"unused-loop-control-variable\",\n    \"noqa_row\": 610,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-loop-control-variable\"\n  }\n]",
+  "ruff_error": ""
+}

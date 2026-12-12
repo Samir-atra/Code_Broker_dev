@@ -1,0 +1,340 @@
+{
+  "target": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics",
+  "selected_rules": [
+    "D"
+  ],
+  "ruff_exit_code": 1,
+  "violation_count": 12,
+  "rule_counts": {
+    "D": 12
+  },
+  "ruff_score": 40.0,
+  "findings": [
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 19
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_distribution.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 14
+      },
+      "message": "First line of docstring should be in imperative mood: \"Reads training metadata and saves a bar chart of class counts.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 16
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_distribution.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 19
+            },
+            "location": {
+              "column": 1,
+              "row": 19
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 16
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 19
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_name_distribution.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 14
+      },
+      "message": "First line of docstring should be in imperative mood: \"Reads training metadata and saves a bar chart of class name counts.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 16
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_name_distribution.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 19
+            },
+            "location": {
+              "column": 1,
+              "row": 19
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 16
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 19
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/common_name_distribution.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 14
+      },
+      "message": "First line of docstring should be in imperative mood: \"Reads training metadata and saves a bar chart of all common name counts.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 16
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/common_name_distribution.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 19
+            },
+            "location": {
+              "column": 1,
+              "row": 19
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 16
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 19
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/latitude_distribution.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 14
+      },
+      "message": "First line of docstring should be in imperative mood: \"Reads training metadata and saves a histogram of latitude coordinates.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 16
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/latitude_distribution.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 19
+            },
+            "location": {
+              "column": 1,
+              "row": 19
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 16
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 19
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/longitude_distribution.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 14
+      },
+      "message": "First line of docstring should be in imperative mood: \"Reads training metadata and saves a histogram of longitude coordinates.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 16
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/longitude_distribution.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 19
+            },
+            "location": {
+              "column": 1,
+              "row": 19
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 16
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 19
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/scientific_name_distribution.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 14
+      },
+      "message": "First line of docstring should be in imperative mood: \"Reads training metadata and saves a bar chart of all scientific name counts.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 16
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/scientific_name_distribution.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 19
+            },
+            "location": {
+              "column": 1,
+              "row": 19
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 16
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 19,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    }
+  ],
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 19\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_distribution.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 14\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Reads training metadata and saves a bar chart of class counts.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 16\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_distribution.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 19\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 19\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 16\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 19\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_name_distribution.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 14\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Reads training metadata and saves a bar chart of class name counts.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 16\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_name_distribution.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 19\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 19\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 16\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 19\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/common_name_distribution.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 14\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Reads training metadata and saves a bar chart of all common name counts.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 16\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/common_name_distribution.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 19\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 19\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 16\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 19\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/latitude_distribution.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 14\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Reads training metadata and saves a histogram of latitude coordinates.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 16\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/latitude_distribution.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 19\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 19\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 16\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 19\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/longitude_distribution.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 14\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Reads training metadata and saves a histogram of longitude coordinates.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 16\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/longitude_distribution.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 19\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 19\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 16\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 19\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/scientific_name_distribution.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 14\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Reads training metadata and saves a bar chart of all scientific name counts.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 16\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/scientific_name_distribution.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 19\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 19\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 16\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 19,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  }\n]",
+  "ruff_error": "\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`incorrect-blank-line-before-class` (D203) and `blank-line-before-class` (D211) are incompatible. Ignoring `incorrect-blank-line-before-class`.\u001b[0m\n\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`multi-line-summary-first-line` (D212) and `multi-line-summary-second-line` (D213) are incompatible. Ignoring `multi-line-summary-second-line`.\u001b[0m\n"
+}

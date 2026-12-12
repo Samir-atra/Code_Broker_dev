@@ -1,0 +1,16 @@
+{
+  "target": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py",
+  "selected_rules": [
+    "F",
+    "B",
+    "BLE",
+    "PERF"
+  ],
+  "ruff_exit_code": 0,
+  "violation_count": 0,
+  "rule_counts": {},
+  "ruff_score": 100.0,
+  "findings": [],
+  "ruff_output": "[]",
+  "ruff_error": ""
+}

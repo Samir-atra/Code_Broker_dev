@@ -1,0 +1,111 @@
+{
+  "target": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+  "selected_rules": [
+    "D"
+  ],
+  "ruff_exit_code": 1,
+  "violation_count": 5,
+  "rule_counts": {
+    "D": 5
+  },
+  "ruff_score": 75.0,
+  "findings": [
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 74,
+        "row": 26
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 26
+      },
+      "message": "First line of docstring should be in imperative mood: \"Extracts features and labels with enhanced feature engineering.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 26,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 51,
+        "row": 93
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 93
+      },
+      "message": "First line of docstring should be in imperative mood: \"Identifies continuous sequential blocks.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 93,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 72,
+        "row": 103
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 103
+      },
+      "message": "First line of docstring should be in imperative mood: \"Processes CSV into 3D sequential samples - Original approach.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 103,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 46,
+        "row": 162
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": null,
+      "location": {
+        "column": 9,
+        "row": 162
+      },
+      "message": "First line of docstring should be in imperative mood: \"Initializes the PCN classifier.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 162,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 59,
+        "row": 502
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 502
+      },
+      "message": "First line of docstring should be in imperative mood: \"Main execution block for training and inference.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 502,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    }
+  ],
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 74,\n      \"row\": 26\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 26\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Extracts features and labels with enhanced feature engineering.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 26,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 51,\n      \"row\": 93\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 93\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Identifies continuous sequential blocks.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 93,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 72,\n      \"row\": 103\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 103\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Processes CSV into 3D sequential samples - Original approach.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 103,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 46,\n      \"row\": 162\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 9,\n      \"row\": 162\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Initializes the PCN classifier.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 162,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 59,\n      \"row\": 502\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/pcn/pcn_traffic.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 502\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Main execution block for training and inference.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 502,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  }\n]",
+  "ruff_error": "\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`incorrect-blank-line-before-class` (D203) and `blank-line-before-class` (D211) are incompatible. Ignoring `incorrect-blank-line-before-class`.\u001b[0m\n\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`multi-line-summary-first-line` (D212) and `multi-line-summary-second-line` (D213) are incompatible. Ignoring `multi-line-summary-second-line`.\u001b[0m\n"
+}

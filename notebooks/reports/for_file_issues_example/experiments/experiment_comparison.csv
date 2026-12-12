@@ -1,0 +1,5 @@
+Experiment,Structural completeness (%),Runtime (s),Status,Faithfulness (%),Completeness (%),Actionability (%),Calibration (%),Structure (%),Mean quality (%)
+static_only,100.0,4.378628566999851,ok,95.0,85.0,60.0,90.0,100.0,86.0
+ungrounded_single_gemini,100.0,5.8922059290002835,ok,45.0,75.0,80.0,50.0,100.0,70.0
+grounded_single_gemini,100.0,9.64894609799967,ok,95.0,92.0,95.0,90.0,100.0,94.4
+ungrounded_multiagent,100.0,17.90710406700009,ok,0.0,60.0,70.0,50.0,100.0,56.0

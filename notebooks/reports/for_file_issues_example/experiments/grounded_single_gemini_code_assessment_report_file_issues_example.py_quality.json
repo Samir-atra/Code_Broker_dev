@@ -1,0 +1,65 @@
+{
+  "name": "grounded_single_gemini",
+  "report": "# Code Assessment Report\n## 1. Code Description\n### Overview\nThe provided source file, `src/issues_example.py`, functions as a test fixture containing intentionally insecure or anti-patterned code demonstrations. As documented in its module-level docstring, it is not imported by the main application. It illustrates patterns such as placeholder passwords, weak hashing algorithms, dynamic evaluation, and highly repetitive conditional logic.\n\n### Component Breakdown\nThe module consists of four Python functions:\n- `use_placeholder_password()` (lines 10\u201313): Returns a static string representing a hardcoded password example.\n- `use_weak_digest()` (lines 16\u201318): Computes an MD5 checksum on a fixed byte string using the `hashlib` library.\n- `evaluate_fixed_expression()` (lines 21\u201323): Evaluates a literal arithmetic string via the `eval()` built-in function.\n- `classify_value(value)` (lines 26\u201381): Implements a long chain of `if-elif-else` branches mapping integer values (from below -12 to above 12) to text labels.\n\n### Functionality Summary\nThe module exports utility/demonstration helpers that return fixed strings (`use_placeholder_password`, `use_weak_digest`, `evaluate_fixed_expression`) or classify a numeric input into string labels (`classify_value`). Because it acts as an isolated fixture, it has no active entry points or runtime integration within a broader codebase.\n\n---\n\n## 2. Code Correctness Assessment\n### Functionality & Type Safety\n- **Type Safety**: `mypy` reported a status of `ok` with an empty error stream (`stdout: \"\\n\"`), meaning type checks pass successfully (though type annotations are absent).\n- **Correctness**: The logical execution of each function is deterministic for the hardcoded values and inputs supplied. However, `classify_value(value)` lacks type hints and robust handling for non-integer inputs (which would raise a `TypeError` when performing comparisons like `value < -12`).\n\n### Security\nBandit identified three security findings of varying severity in `src/issues_example.py`:\n1. **B105 (Low Severity, Medium Confidence)**: Hardcoded password string `'example-only-not-a-real-secret'` at line 12 (`use_placeholder_password`).\n2. **B324 (High Severity, High Confidence)**: Use of weak MD5 hash (`hashlib.md5`) for security at line 18 (`use_weak_digest`). CWE-327.\n3. **B307 (Medium Severity, High Confidence)**: Use of potentially insecure `eval()` function at line 23 (`evaluate_fixed_expression`). CWE-78.\n\n### Ruff Correctness Findings\n`ruff_correctness` (selecting `F,B,BLE,PERF`) returned a clean status with `0` findings (`stdout: \"[]\"`).\n\n### Resource Efficiency\nNo specific resource leaks or performance anti-patterns (such as inefficient loops or sub-optimal string concatenations) were flagged by Ruff (`PERF` selectors). However, `classify_value` uses an unscaled `O(N)` linear check sequence across 27 branches rather than an `O(1)` dictionary or mapping lookup.\n\n### Test Coverage\n`pytest` reported `not_applicable` with the message: `\"No test_*.py files found under the target root.\"` There is zero test coverage for `issues_example.py`.\n\n### Overall Correctness Score\n**Score**: 55 / 100\n**Evidence**: While static type checkers (`mypy`, `ruff_correctness`) report no type or correctness errors, Bandit flags multiple security vulnerabilities (weak cryptography, hardcoded secrets, and `eval()` usage). Furthermore, there is a complete absence of unit tests (`pytest` found no test files).\n\n---\n\n## 3. Code Style Assessment\n### Readability\nReadability is severely hindered in `classify_value` (lines 26\u201381) due to 27 redundant `elif` blocks checking sequential integers. Pylint notes that this creates excessive branching and return statements.\n\n### Maintainability\nMaintainability is poor for `classify_value` because adding or changing classification thresholds requires updating a massive block of procedural conditional statements instead of a declarative configuration or dictionary. Radon cognitive complexity (`radon_cc`) rates `classify_value` with a rank of **D** due to a complexity score of `27`. The overall Maintainability Index (`radon_mi`) is `52.02` (Rank **A** for the file overall, though dragged down by the massive function).\n\n### Linting\n- **Pylint**: Rated the code at `9.35/10` and raised four messages:\n  - `W0123: Use of eval (eval-used)` at line 23.\n  - `R1705: Unnecessary \"elif\" after \"return\"` at line 28.\n  - `R0911: Too many return statements (27/6)` at line 26.\n  - `R0912: Too many branches (27/12)` at line 26.\n- **Ruff Style**: `ruff_style` (selecting `D`) completed with `0` errors (though minor docstring formatting warnings were emitted by the CLI).\n\n### Unused Code\n`vulture` flagged all four functions in the module as unused code with 60% confidence:\n- `use_weak_digest` at line 16 (3 lines)\n- `evaluate_fixed_expression` at line 21 (3 lines)\n- `use_placeholder_password` at line 10 (4 lines)\n- `classify_value` at line 26 (56 lines)\n\n### Documentation/API\n- Module-level docstring is present and clearly explains that the file contains intentionally insecure patterns and test fixtures.\n- Function-level docstrings are present for all four functions.\n- Griffe inspection failed with: `Could not resolve alias issues_example.hashlib pointing at hashlib (in .../src/issues_example.py:7)`, indicating an issue resolving module-level imports during documentation graph generation.\n\n### Best Practices\nThe module violates several Python best practices by design (e.g., using `eval()`, hardcoding credentials, and utilizing MD5). From a structural standpoint, using a long `if-elif` ladder instead of a mapping structure for discrete value classification violates clean code principles.\n\n### Overall Style Score\n**Score**: 60 / 100\n**Evidence**: Pylint scores the file 9.35/10 and Ruff style checks pass cleanly with module/function docstrings present. However, Vulture flags every function as unused, Radon CC rates `classify_value` at rank D (complexity 27), Pylint flags excessive branches/returns and `eval` usage, and Griffe fails to inspect the module due to import alias resolution errors.\n\n---\n\n## 4. Suggested Improvements\n### Functionality & Correctness\n- **Replace Insecure Functions**: Remove or refactor `eval()` in `evaluate_fixed_expression()` to use safe alternatives like `ast.literal_eval()` or direct arithmetic.\n- **Upgrade Cryptographic Hash**: Replace `hashlib.md5()` in `use_weak_digest()` with secure hashing algorithms (e.g., `hashlib.sha256`) or explicitly pass `usedforsecurity=False` if MD5 is strictly required for non-security use cases.\n- **Add Unit Tests**: Create a corresponding test suite (e.g., `tests/test_issues_example.py`) to achieve full test coverage for all functions.\n\n### Code Style & Quality\n- **Refactor `classify_value`**: Replace the 27-branch `if-elif-else` ladder in `classify_value` with a dictionary mapping or a bounding lookup structure to reduce cognitive complexity from 27 (Rank D) down to 1.\n- **Address Pylint Warnings**: Remove unnecessary `elif` keywords after `return` statements (`R1705`) and break down overly complex functions (`R0911`, `R0912`).\n- **Fix Griffe Import Resolution**: Clean up module-level imports or configure Griffe properly so that alias resolution succeeds during documentation generation.\n\n### Best Practices\n- **Externalize Test Fixtures**: Ensure that test fixtures containing intentionally insecure patterns (such as hardcoded placeholder passwords) are isolated inside a dedicated `tests/fixtures/` directory rather than mixed into source code paths scanned by linters and security scanners.\n- **Add Type Annotations**: Introduce explicit type hints (e.g., `int -> str` for `classify_value`) to enhance static analysis robustness with `mypy`.",
+  "report_path": "/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/notebooks/reports/experiments/grounded_single_gemini_code_assessment_report_file_issues_example.py.md",
+  "quality": {
+    "faithfulness": {
+      "score": 95.0,
+      "rationale": "The report accurately cites the diagnostics reference (Bandit, Pylint, Vulture, Radon CC/MI, mypy) and source code contents. All claimed findings, line numbers, and metric results match the provided logs precisely.",
+      "strengths": [
+        "Accurately captures Bandit security issues (B105, B324, B307).",
+        "Correctly integrates Pylint and Radon complexity rankings.",
+        "Faithfully reports Vulture and Griffe outputs."
+      ],
+      "weaknesses": [
+        "Minor conflation in line range for classify_value in the radon section (listed up to line 81 while source has 71 loc, though radon output itself stated endline 81)."
+      ]
+    },
+    "completeness": {
+      "score": 92.0,
+      "rationale": "Covers correctness, security, style, maintainability, linting, test coverage, and documentation comprehensively based on the provided diagnostic tools.",
+      "strengths": [
+        "Addresses all dimensions including security, type safety, linting, complexity, and documentation.",
+        "Notes the lack of unit tests via pytest results."
+      ],
+      "weaknesses": [
+        "Could have expanded slightly more on the exact nature of the Griffe failure relative to python import handling."
+      ]
+    },
+    "actionability": {
+      "score": 95.0,
+      "rationale": "Suggestions are concrete, pointing out specific functions, file paths, and replacement patterns (e.g., using ast.literal_eval, dictionary mapping for classify_value, and moving fixtures to tests/fixtures/).",
+      "strengths": [
+        "Provides specific refactoring steps for `classify_value` to reduce cognitive complexity.",
+        "Suggests precise alternatives for `eval` and `md5`."
+      ],
+      "weaknesses": [
+        "None significant."
+      ]
+    },
+    "scoring_calibration": {
+      "score": 90.0,
+      "rationale": "The scores (55 for correctness due to security flags and 60 for style due to massive complexity and unused code) are reasonable and well-justified by the diagnostic data.",
+      "strengths": [
+        "Scores reflect the tension between clean static type checking and severe security/complexity anti-patterns present in a demonstration fixture."
+      ],
+      "weaknesses": [
+        "Pylint rated the code 9.35/10, making a style score of 60 potentially a bit harsh, but the justification regarding Radon D rank and Vulture unused warnings provides adequate counterbalance."
+      ]
+    },
+    "structure_adherence": {
+      "score": 100.0,
+      "rationale": "All required markdown headings, component breakdowns, correctness assessments, style assessments, and suggested improvements sections are present and logically structured.",
+      "strengths": [
+        "Strict adherence to standard report sections.",
+        "Clear formatting and clean markdown usage."
+      ],
+      "weaknesses": []
+    },
+    "executive_summary": "The evaluated report is a thorough, highly faithful, and actionable assessment of the provided source code and diagnostic outputs. It accurately captures security vulnerabilities from Bandit, complexity and maintainability issues from Radon and Pylint, and provides clear, specific recommendations for refactoring."
+  },
+  "structural_completeness": 100.0,
+  "elapsed_seconds": 9.64894609799967,
+  "error": null,
+  "missing_headings": []
+}

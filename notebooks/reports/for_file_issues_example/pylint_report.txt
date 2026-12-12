@@ -1,0 +1,9 @@
+************* Module issues_example
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py:23:11: W0123: Use of eval (eval-used)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py:28:4: R1705: Unnecessary "elif" after "return", remove the leading "el" from "elif" (no-else-return)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py:26:0: R0911: Too many return statements (27/6) (too-many-return-statements)
+/home/samer/Documents/studies/5-Day AI Agents Intensive kaggle/capstone_project/Code_Broker_dev/src/issues_example.py:26:0: R0912: Too many branches (27/12) (too-many-branches)
+
+------------------------------------------------------------------
+Your code has been rated at 9.35/10 (previous run: 9.35/10, +0.00)
+
