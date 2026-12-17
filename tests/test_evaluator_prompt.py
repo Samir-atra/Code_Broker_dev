@@ -238,3 +238,213 @@ def test_build_evaluation_prompt_contains_all_dimensions():
     assert "Radon" in prompt
     assert "Pylint" in prompt
     assert "app.py" in prompt
+
+
+def test_notebook_evaluator_prompt_includes_paper_discrimination_rules():
+    """Tests that the evaluator notebook prompt enforces paper-aligned discrimination."""
+    import json
+    from pathlib import Path
+
+    nb_path = Path(__file__).resolve().parent.parent / "notebooks" / "code_broker_report_evaluator.ipynb"
+    nb = json.loads(nb_path.read_text(encoding="utf-8"))
+    ns: dict = {"CODEBROKER_REPORT_TEMPLATE": "# Code Assessment Report\n## 1. Code Description\n"}
+    exec("import os, re\nfrom pathlib import Path", ns)
+    exec("".join(nb["cells"][3]["source"]), ns)
+
+    prompt = ns["build_evaluation_prompt"](
+        source_code_dict={"app.py": "def run(): pass\n"},
+        report_text="# Code Assessment Report\n## 1. Code Description\nClean app",
+        weights={
+            "faithfulness": 0.25,
+            "completeness": 0.20,
+            "actionability": 0.25,
+            "scoring_calibration": 0.15,
+            "structure_adherence": 0.15,
+        },
+        report_template=ns["CODEBROKER_REPORT_TEMPLATE"],
+    )
+
+    assert "CODEBROKER PAPER SPECIFICATION & QUALITY CONTRACT" in prompt
+    assert "CRITICAL DISCRIMINATION RULES" in prompt
+    assert "[GROUND TRUTH STATIC TOOL DIAGNOSTICS]" in prompt
+    assert "Penalizing Static-Only Reports" in prompt
+    for tool in ("Pylint", "Mypy", "Ruff", "Bandit", "Radon", "BugsInPy", "Vulture", "Griffe"):
+        assert tool in prompt
+
+
+def _load_evaluator_notebook_ns():
+    """Load helper functions and schemas from code_broker_report_evaluator.ipynb."""
+    import json
+    from pathlib import Path
+    from pydantic import BaseModel, Field
+
+    nb_path = Path(__file__).resolve().parent.parent / "notebooks" / "code_broker_report_evaluator.ipynb"
+    nb = json.loads(nb_path.read_text(encoding="utf-8"))
+    ns: dict = {"BaseModel": BaseModel, "Field": Field}
+    # Load CODEBROKER_REPORT_TEMPLATE from Cell 1
+    c1_lines = "".join(nb["cells"][1]["source"])
+    start = c1_lines.index("CODEBROKER_REPORT_TEMPLATE")
+    end = c1_lines.index('"""\n', start + 30) + 3
+    exec("import os, re\nfrom pathlib import Path\n" + c1_lines[start:end], ns)
+    exec("".join(nb["cells"][5]["source"]), ns)
+    exec("".join(nb["cells"][3]["source"]), ns)
+    return ns
+
+
+def test_evaluator_rejects_quality_json_and_caps_static_stub_report():
+    """Verify JSON rejection and deterministic caps on static-only boilerplate reports."""
+    from pathlib import Path
+    import pytest
+
+    ns = _load_evaluator_notebook_ns()
+    with pytest.raises(ValueError, match="not a JSON file"):
+        ns["load_code_broker_report"]("some_report_quality.json")
+
+    static_report = Path(
+        "notebooks/reports/for_file_llm_adk_agent_module/experiments/"
+        "static_only_code_assessment_report_file_llm_adk_agent_module.py.md"
+    ).read_text(encoding="utf-8")
+
+    DimensionScore = ns["DimensionScore"]
+    CodeBrokerQualityReport = ns["CodeBrokerQualityReport"]
+    inflated = CodeBrokerQualityReport(
+        faithfulness=DimensionScore(score=100.0, weight=0.25, rationale="ok"),
+        completeness=DimensionScore(score=100.0, weight=0.20, rationale="ok"),
+        actionability=DimensionScore(score=100.0, weight=0.25, rationale="ok"),
+        scoring_calibration=DimensionScore(score=100.0, weight=0.15, rationale="ok"),
+        structure_adherence=DimensionScore(score=100.0, weight=0.15, rationale="ok"),
+        code_broker_scores_critique="ok",
+        executive_summary="ok",
+    )
+    enforced = ns["enforce_deterministic_evaluation_rules"](inflated, static_report)
+    assert enforced.scoring_calibration.score <= 25.0
+    assert enforced.actionability.score <= 35.0
+    assert enforced.completeness.score <= 45.0
+    assert enforced.faithfulness.score <= 65.0
+    assert enforced.structure_adherence.score < 25.0
+
+
+def test_evaluator_caps_ungrounded_report_without_tool_citations():
+    """Verify ungrounded reports lacking deterministic tool citations are capped."""
+    ns = _load_evaluator_notebook_ns()
+    ungrounded = """# Code Assessment Report
+## 1. Code Description
+### Overview
+This module implements an agent runner and helper utilities for workflow orchestration.
+## 2. Code Correctness Assessment
+### Overall Correctness Score
+88% - The code looks clean and well structured overall.
+## 3. Code Style Assessment
+### Overall Style Score
+90% - Formatting and naming look consistent across functions.
+## 4. Suggested Improvements
+### Functionality & Correctness
+Consider adding more error handling around external calls in `run_agent`.
+"""
+    DimensionScore = ns["DimensionScore"]
+    CodeBrokerQualityReport = ns["CodeBrokerQualityReport"]
+    inflated = CodeBrokerQualityReport(
+        faithfulness=DimensionScore(score=95.0, weight=0.25, rationale="ok"),
+        completeness=DimensionScore(score=90.0, weight=0.20, rationale="ok"),
+        actionability=DimensionScore(score=85.0, weight=0.25, rationale="ok"),
+        scoring_calibration=DimensionScore(score=90.0, weight=0.15, rationale="ok"),
+        structure_adherence=DimensionScore(score=100.0, weight=0.15, rationale="ok"),
+        code_broker_scores_critique="ok",
+        executive_summary="ok",
+    )
+    enforced = ns["enforce_deterministic_evaluation_rules"](inflated, ungrounded)
+    assert enforced.faithfulness.score <= 60.0
+    assert enforced.completeness.score <= 65.0
+    assert enforced.scoring_calibration.score <= 60.0
+
+
+def test_evaluator_runs_ground_truth_static_tools_and_preserves_grounded_scores():
+    """Verify static tool runner executes and grounded reports are not capped."""
+    ns = _load_evaluator_notebook_ns()
+    tool_reports = ns["run_ground_truth_static_tools"]("src/issues_example.py")
+    assert "pylint_report.txt" in tool_reports
+    assert "ruff_correctness_report.txt" in tool_reports
+    assert "radon_cc_report.txt" in tool_reports
+
+    prompt = ns["build_evaluation_prompt"](
+        source_code_dict={"issues_example.py": "def f(): pass\n"},
+        report_text="# Code Assessment Report\n## 1. Code Description\nDescribes issues_example.py.",
+        weights={
+            "faithfulness": 0.25,
+            "completeness": 0.20,
+            "actionability": 0.25,
+            "scoring_calibration": 0.15,
+            "structure_adherence": 0.15,
+        },
+        report_template="# Code Assessment Report\n## 1. Code Description\n",
+        tool_reports_dict=tool_reports,
+    )
+    assert "[GROUND TRUTH STATIC TOOL DIAGNOSTICS]" in prompt
+    assert "pylint_report.txt" in prompt
+
+    grounded = """# Code Assessment Report
+## 1. Code Description
+This module (`issues_example.py`) contains intentional defects for static-analysis benchmarking.
+## 2. Code Correctness Assessment
+Pylint (`W0612`, `C0114`), Ruff (`F401`, `B006`), Mypy type errors, Bandit (`B101`), and Radon cyclomatic complexity metrics confirm multiple correctness issues.
+### Overall Correctness Score
+45% - Calibrated to the Ruff, Mypy, and Bandit findings above.
+## 3. Code Style Assessment
+Pylint, Ruff `D100`, Vulture, and Griffe highlight missing docstrings and unused code.
+### Overall Style Score
+50% - Calibrated to Pylint and Ruff style diagnostics.
+## 4. Suggested Improvements
+Remove unused imports (`F401`) and mutable default arguments (`B006`) in `issues_example.py`.
+"""
+    DimensionScore = ns["DimensionScore"]
+    CodeBrokerQualityReport = ns["CodeBrokerQualityReport"]
+    high = CodeBrokerQualityReport(
+        faithfulness=DimensionScore(score=95.0, weight=0.25, rationale="ok"),
+        completeness=DimensionScore(score=92.0, weight=0.20, rationale="ok"),
+        actionability=DimensionScore(score=94.0, weight=0.25, rationale="ok"),
+        scoring_calibration=DimensionScore(score=93.0, weight=0.15, rationale="ok"),
+        structure_adherence=DimensionScore(score=100.0, weight=0.15, rationale="ok"),
+        code_broker_scores_critique="ok",
+        executive_summary="ok",
+    )
+    enforced = ns["enforce_deterministic_evaluation_rules"](
+        high, grounded, report_template="# Code Assessment Report\n## 1. Code Description\n## 2. Code Correctness Assessment\n### Overall Correctness Score\n## 3. Code Style Assessment\n### Overall Style Score\n## 4. Suggested Improvements\n"
+    )
+    assert enforced.faithfulness.score == 95.0
+    assert enforced.scoring_calibration.score == 93.0
+
+
+def test_experiments_build_static_report_omits_empty_and_llm_headings():
+    """Verify build_static_report omits Description, Suggested Improvements, and failed tools."""
+    import json
+    from pathlib import Path
+
+    nb_path = Path(__file__).resolve().parent.parent / "notebooks" / "code_broker_experiments.ipynb"
+    nb = json.loads(nb_path.read_text(encoding="utf-8"))
+    c6 = "".join(nb["cells"][6]["source"])
+    start = c6.index("def build_static_report(")
+    ns: dict = {
+        "SOURCE_FILES": {"app.py": "def f(): pass"},
+        "static_score": lambda r: (88.0, 92.0),
+        "result_text": lambda r: r.get("stdout", ""),
+    }
+    exec("from typing import Any\n" + c6[start:], ns)
+
+    report = ns["build_static_report"](
+        "def f(): pass",
+        {
+            "ruff_correctness": {"status": "ok", "returncode": 0, "stdout": "All checks passed"},
+            "bandit": {"status": "unavailable", "returncode": None, "stdout": ""},
+            "pytest": {"status": "not_applicable", "returncode": None, "stdout": ""},
+            "pylint": {"status": "ok", "returncode": 0, "stdout": "10.00/10"},
+            "vulture": {"status": "error", "returncode": 3, "stdout": "error"},
+        },
+    )
+    assert "## 1. Code Description" not in report
+    assert "## 4. Suggested Improvements" not in report
+    assert "### Security" not in report
+    assert "### Test Coverage" not in report
+    assert "### Unused Code" not in report
+    assert "reported below" not in report.lower()
+    assert "### Ruff Correctness Findings" in report
+    assert "### Linting" in report
