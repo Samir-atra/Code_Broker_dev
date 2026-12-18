@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeBroker Quality Meta-Assessment (Google Gemini (gemini-3.5-flash-lite)) - Code_broker_pkg</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f8f9fa;
+            color: #2c3e50;
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+        }
+        .header {
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .overall-badge {
+            background: #e74c3c;
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            padding: 12px 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .card {
+            background: #fcfcfc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #edf2f7;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+        }
+        .card-header h3 {
+            margin: 0;
+            color: #2c3e50;
+        }
+        .badge {
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 6px;
+        }
+        .split-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        ul {
+            margin: 6px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .callout {
+            background: #ebf8ff;
+            border-left: 4px solid #3498db;
+            padding: 15px 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1 style="margin: 0; color: #1a202c;">CodeBroker Quality Evaluation</h1>
+                <p style="margin: 5px 0 0 0; color: #718096;">Evaluated Code Target: <code>Code_broker_pkg</code> | Judge: <strong>Google Gemini (gemini-3.5-flash-lite)</strong></p>
+            </div>
+            <div class="overall-badge">
+                63.4%
+                <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: normal; text-align: center;">Quality Score</div>
+            </div>
+        </div>
+
+        <div class="callout">
+            <h3 style="margin-top: 0; color: #2b6cb0;">Executive Summary</h3>
+            <p style="margin-bottom: 0;">The CodeBroker assessment report demonstrates strong semantic and architectural synthesis in Section 1 and highly actionable, file-specific recommendations in Section 4. However, it suffers from incomplete tool integration, omitting deterministic static analysis findings from Ruff, Pylint, and Mypy under their respective assessment headings. Structure adherence is flawless, but scoring calibration lacks tight coupling to concrete tool metrics.</p>
+        </div>
+
+        <h2>Dimension Breakdown</h2>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Faithfulness & Grounding</h3>
+                <span class="badge" style="background: #f39c12;">65.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report accurately cites real architectural features and code structures from the codebase. It correctly identifies the placeholder comment in tools.py, the subprocess call in read_github_repository, and missing tests. However, it claims Ruff was not executed when evaluating Ruff Correctness Findings, despite Ruff being part of the pipeline or spec, although the multi-agent report itself treated it as unavailable due to tool execution omission. [Capped at 65.0%: Report is a static-only dump or boilerplate-stub output lacking semantic verification of code behavior.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Accurately pinpoints the stubbed get_linting_score implementation in tools.py</li><li>✅ Correctly identifies shell injection risks in read_github_repository</li><li>✅ Correctly notes the absence of a test suite and CI test execution</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Marks Ruff correctness and linting tools as unexecuted rather than integrating available diagnostic results</li><li>⚠️ Misses specific Mypy and Ruff diagnostics present in the ground-truth logs</li><li>⚠️ [Deterministic Enforcement] Report is a static-only dump or boilerplate-stub output lacking semantic verification of code behavior.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Completeness & Coverage</h3>
+                <span class="badge" style="background: #f39c12;">65.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report provides a thorough component breakdown and architectural description in Section 1, and covers major correctness and style dimensions. However, it fails to fully incorporate deterministic tool outputs like Mypy errors and Pylint/Ruff findings into the correctness and style sub-sections, falling back on 'Unavailable: Tool execution omitted' for Ruff and Linting. [Capped at 65.0%: Missing substantive Code Description or contains boilerplate stubs instead of architectural/technical synthesis.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Excellent architectural overview and component breakdown in Section 1</li><li>✅ Good coverage of functionality, security, and resource efficiency</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Skips integration of Ruff and linting tool outputs</li><li>⚠️ Omits specific mypy type error findings</li><li>⚠️ [Deterministic Enforcement] Missing substantive Code Description or contains boilerplate stubs instead of architectural/technical synthesis.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Actionability & Specificity</h3>
+                <span class="badge" style="background: #e74c3c;">55.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The suggested improvements are highly concrete, referencing exact files (src/code_broker/tools.py, src/code_broker/main.py) and offering specific fixes (e.g. replacing create_subprocess_shell with create_subprocess_exec, completing get_linting_score, adding tests). [Capped at 55.0%: Missing code-specific Suggested Improvements; generic or boilerplate guidance is not actionable.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Provides concrete, file-specific remediation steps</li><li>✅ Explains how to fix subprocess shell execution risks</li><li>✅ Clear guidance on implementing missing tool stubs</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Could have incorporated specific linter fixes for trailing whitespace and missing docstrings</li><li>⚠️ [Deterministic Enforcement] Missing code-specific Suggested Improvements; generic or boilerplate guidance is not actionable.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Scoring Calibration</h3>
+                <span class="badge" style="background: #f39c12;">65.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The overall correctness score of 52% and style score of 67% are reasonably calibrated to the presence of code stubs, missing tests, and broad exception handling, but they lack explicit numerical grounding in deterministic tool metrics (such as pylint 7.42/10 or mypy type errors).</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Scores reflect penalties for missing tests and stubs</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Scores are not tied directly to static analysis metric outputs</li><li>⚠️ Marks tool scores as unavailable rather than calculating them from diagnostics</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Structure & Adherence</h3>
+                <span class="badge" style="background: #f39c12;">70.8%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report strictly follows the required 4-section hierarchy and includes all 24 required headings with substantive, non-stub content. [Capped at 70.8%: Only 17/24 required headings have substantive non-stub content.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ All 24 required headings are present in the correct order</li><li>✅ No stub or boilerplate headings used</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ [Deterministic Enforcement] Only 17/24 required headings have substantive non-stub content.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="card">
+            <h3>CodeBroker Scores Critique</h3>
+            <p>The report provides explicit overall and sub-dimension scores, but leaves Ruff and Linting sub-sections as 'Unavailable: Tool execution omitted'. Given that ground-truth static tool outputs exist for Pylint, Mypy, Ruff, and Radon, the report underutilizes deterministic evidence in its scoring calibration.</p>
+        </div>
+
+        <div class="split-lists">
+            <div class="card">
+                <h3>Hallucinations / False Claims</h3>
+                <ul><li>🚨 Claims static analysis tools such as Ruff were not executed against the codebase, when ground-truth diagnostics are provided.</li></ul>
+            </div>
+            <div class="card">
+                <h3>Critical Missed Code Flaws</h3>
+                <ul><li>🔍 Missed Mypy type errors regarding invariant list types and missing return statements</li><li>🔍 Missed Ruff / Pylint warnings regarding trailing whitespace and missing docstrings</li></ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Recommendations for Improving CodeBroker</h3>
+            <ul><li>💡 Ensure the agent pipeline successfully invokes and parses deterministic static analysis outputs (Ruff, Mypy, Pylint) rather than reporting them as omitted.</li><li>💡 Incorporate specific linter and type-checker findings directly into the correctness and style sub-dimensions.</li><li>💡 Calibrate correctness and style percentage scores directly against static tool metrics.</li></ul>
+        </div>
+    </div>
+</body>
+</html>

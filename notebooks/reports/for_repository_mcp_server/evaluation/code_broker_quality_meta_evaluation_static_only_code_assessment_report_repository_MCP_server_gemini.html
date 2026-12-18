@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeBroker Quality Meta-Assessment (Google Gemini (gemini-3.5-flash-lite)) - MCP_server</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f8f9fa;
+            color: #2c3e50;
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+        }
+        .header {
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .overall-badge {
+            background: #e74c3c;
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            padding: 12px 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .card {
+            background: #fcfcfc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #edf2f7;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+        }
+        .card-header h3 {
+            margin: 0;
+            color: #2c3e50;
+        }
+        .badge {
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 6px;
+        }
+        .split-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        ul {
+            margin: 6px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .callout {
+            background: #ebf8ff;
+            border-left: 4px solid #3498db;
+            padding: 15px 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1 style="margin: 0; color: #1a202c;">CodeBroker Quality Evaluation</h1>
+                <p style="margin: 5px 0 0 0; color: #718096;">Evaluated Code Target: <code>MCP_server</code> | Judge: <strong>Google Gemini (gemini-3.5-flash-lite)</strong></p>
+            </div>
+            <div class="overall-badge">
+                19.6%
+                <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: normal; text-align: center;">Quality Score</div>
+            </div>
+        </div>
+
+        <div class="callout">
+            <h3 style="margin-top: 0; color: #2b6cb0;">Executive Summary</h3>
+            <p style="margin-bottom: 0;">The evaluated CodeBroker report is severely deficient, consisting of little more than raw JSON tool dumps under a tiny fraction of the required headings. It violates virtually all structural and architectural requirements set forth in the CodeBroker paper specification, failing completely on completeness, actionability, and scoring calibration.</p>
+        </div>
+
+        <h2>Dimension Breakdown</h2>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Faithfulness & Grounding</h3>
+                <span class="badge" style="background: #e74c3c;">40.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The CodeBroker report under evaluation is severely incomplete and merely dumps raw JSON diagnostic data from Bandit and Ruff under a couple of isolated headings. It fails to provide faithful narrative analysis or grounding across the codebase, violating core CodeBroker specifications.</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Successfully includes raw JSON outputs from Bandit and Radon.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Completely lacks semantic or architectural synthesis.</li><li>⚠️ Fails to incorporate most of the ground-truth tool outputs.</li><li>⚠️ Violates the strict negative constraints for ungrounded/raw static-only reports.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Completeness & Coverage</h3>
+                <span class="badge" style="background: #e74c3c;">20.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report completely omits Sections 1, 4, and most of Sections 2 and 3. Out of 24 required headings, only 5 are present, and their contents are raw JSON diagnostic dumps rather than prose summaries.</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>None noted</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Missing Section 1 (Code Description) entirely.</li><li>⚠️ Missing Section 4 (Suggested Improvements) entirely.</li><li>⚠️ Massive gaps in code coverage and metric evaluation.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Actionability & Specificity</h3>
+                <span class="badge" style="background: #e74c3c;">10.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report provides zero synthesized remediation guidance or actionable developer suggestions, instead relying entirely on raw tool dumps.</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>None noted</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ No prioritized, file/symbol-specific fix recommendations.</li><li>⚠️ Lacks Section 4 entirely where improvements should be specified.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Scoring Calibration</h3>
+                <span class="badge" style="background: #e74c3c;">0.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report provides no explicit Overall Correctness % or Style % scores, nor sub-dimension score calibrations.</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>None noted</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Complete absence of scoring metrics or calibration justification.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Structure & Adherence</h3>
+                <span class="badge" style="background: #e74c3c;">20.8%</span>
+            </div>
+            <p><strong>Rationale:</strong> Out of the 24 required headings specified in the CodeBroker report template, only 5 are present, and none conform properly to required prose/analytical structure.</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Uses some matching section titles for headings that are present.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Violates the strict contract by omitting 19 required headings.</li><li>⚠️ Fails to provide substantive content under headings, using raw JSON instead.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="card">
+            <h3>CodeBroker Scores Critique</h3>
+            <p>The CodeBroker report failed to provide any explicit correctness or style scores, making calibration impossible and demonstrating severe failure of the multi-agent assessment pipeline.</p>
+        </div>
+
+        <div class="split-lists">
+            <div class="card">
+                <h3>Hallucinations / False Claims</h3>
+                <ul><li>🚨 No explicit hallucinations were found because the report merely dumped raw tool data without making broader narrative claims.</li></ul>
+            </div>
+            <div class="card">
+                <h3>Critical Missed Code Flaws</h3>
+                <ul><li>🔍 Missed all architectural synthesis of the Flask MCP server and subprocess execution.</li><li>🔍 Failed to analyze Pylint, Mypy, and Vulture diagnostics in a synthesized manner.</li></ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Recommendations for Improving CodeBroker</h3>
+            <ul><li>💡 Ensure the multi-agent pipeline generates all 24 required template headings with substantive narrative prose.</li><li>💡 Implement proper score calculation and calibration modules based on deterministic tool diagnostics.</li><li>💡 Synthesize raw tool outputs into actionable, prioritized developer recommendations in Section 4.</li></ul>
+        </div>
+    </div>
+</body>
+</html>

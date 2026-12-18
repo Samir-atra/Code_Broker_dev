@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeBroker Quality Meta-Assessment (Google Gemini (gemini-3.5-flash-lite)) - analytics</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f8f9fa;
+            color: #2c3e50;
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+        }
+        .header {
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .overall-badge {
+            background: #e74c3c;
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            padding: 12px 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .card {
+            background: #fcfcfc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #edf2f7;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+        }
+        .card-header h3 {
+            margin: 0;
+            color: #2c3e50;
+        }
+        .badge {
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 6px;
+        }
+        .split-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        ul {
+            margin: 6px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .callout {
+            background: #ebf8ff;
+            border-left: 4px solid #3498db;
+            padding: 15px 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1 style="margin: 0; color: #1a202c;">CodeBroker Quality Evaluation</h1>
+                <p style="margin: 5px 0 0 0; color: #718096;">Evaluated Code Target: <code>analytics</code> | Judge: <strong>Google Gemini (gemini-3.5-flash-lite)</strong></p>
+            </div>
+            <div class="overall-badge">
+                59.0%
+                <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: normal; text-align: center;">Quality Score</div>
+            </div>
+        </div>
+
+        <div class="callout">
+            <h3 style="margin-top: 0; color: #2b6cb0;">Executive Summary</h3>
+            <p style="margin-bottom: 0;">The CodeBroker assessment report provides an exceptional architectural description and component breakdown of the six EDA scripts. However, its quality is severely undermined by its failure to incorporate the provided static-analysis diagnostics, resulting in missed linter errors, uncalibrated scoring (85% correctness / 80% style), and placeholder disclaimers. While structural adherence is flawless and general refactoring suggestions are sound, the report lacks deterministic grounding in tool outputs.</p>
+        </div>
+
+        <h2>Dimension Breakdown</h2>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Faithfulness & Grounding</h3>
+                <span class="badge" style="background: #e74c3c;">60.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The CodeBroker report accurately describes the structural purpose of the scripts and their Polars/Matplotlib usage. However, it completely fails to ground its findings in the actual static tool diagnostics. Under Ruff Correctness, Linting, and Test Coverage, it uses placeholder text ('Unavailable: No static-analysis diagnostics are available in this experiment.'), completely missing the real Pylint errors (E0401, W0612, C0411, C0301, C0303, R0801), Mypy seaborn import-untyped errors, Ruff F841 unused variables, and Ruff D401/D413 docstring errors present in the ground-truth diagnostics. [Capped at 60.0%: Ungrounded report: lacks concrete deterministic static-analysis rule codes or multi-tool citations.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Accurate semantic description of file components and fallback paths</li><li>✅ Correct high-level characterization of data ingestion using Polars</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Fails to incorporate actual static-analysis tool diagnostics</li><li>⚠️ Claims diagnostics are unavailable instead of parsing ground-truth tool results</li><li>⚠️ Misses specific rule violations like F841, E0401, and D401</li><li>⚠️ [Deterministic Enforcement] Ungrounded report: lacks concrete deterministic static-analysis rule codes or multi-tool citations.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Completeness & Coverage</h3>
+                <span class="badge" style="background: #e74c3c;">60.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> Section 1 provides a very strong architectural synthesis and component breakdown. However, sections 2 and 3 suffer significantly from treating static analysis and test coverage as unavailable, resulting in incomplete coverage of linting, type safety, and style rule violations surfaced by Ruff and Pylint.</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Excellent architectural synthesis and component breakdown in Section 1</li><li>✅ Good qualitative overview of functionality and resource usage</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Fails to cover linting findings due to missing tool integration in the report</li><li>⚠️ Omits test coverage assessment details</li><li>⚠️ Leaves sections dependent on tool diagnostics empty or placeholder-based</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Actionability & Specificity</h3>
+                <span class="badge" style="background: #e74c3c;">55.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The suggested improvements section offers some reasonable developer guidance (e.g., avoiding .to_list(), extracting shared utilities). However, because it missed the concrete linter errors, it provides no actionable fixes for the specific Pylint, Mypy, and Ruff rule violations present in the codebase. [Capped at 55.0%: Missing code-specific Suggested Improvements; generic or boilerplate guidance is not actionable.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Proposes useful refactoring suggestions like creating a shared utility module</li><li>✅ Recommends adding pytest unit tests</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Fails to address specific static-analysis violations (unused variable 'ax', import ordering, docstring style)</li><li>⚠️ Misses concrete file/line-level remediation guidance based on tool outputs</li><li>⚠️ [Deterministic Enforcement] Missing code-specific Suggested Improvements; generic or boilerplate guidance is not actionable.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Scoring Calibration</h3>
+                <span class="badge" style="background: #e74c3c;">55.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report assigns an Overall Correctness Score of 85/100 and an Overall Style Score of 80/100. Given that ground-truth Pylint rates the code at 4.94/10 and multiple Ruff/Mypy/Pylint errors are present, these scores are inflated and uncalibrated against actual static tool diagnostics.</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Provides explicit percentage scores and sub-dimension justifications</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Scores are inflated (85% and 80%) despite significant linter warnings and errors</li><li>⚠️ Fails to factor in actual static analysis tool penalties into the scoring logic</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Structure & Adherence</h3>
+                <span class="badge" style="background: #f39c12;">66.7%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report strictly adheres to the required CodeBroker report template, containing all 4 main sections and exactly 24 required sub-headings with non-empty prose content under each. [Capped at 66.7%: Only 16/24 required headings have substantive non-stub content.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Perfect adherence to the 24-heading required template structure</li><li>✅ No missing headings or incorrect naming conventions</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ [Deterministic Enforcement] Only 16/24 required headings have substantive non-stub content.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="card">
+            <h3>CodeBroker Scores Critique</h3>
+            <p>CodeBroker assigns an Overall Correctness Score of 85% and an Overall Style Score of 80%, which are overly generous and uncalibrated. Ground-truth Pylint rates the code at 4.94/10, and multiple linting, typing, and style errors exist across the files (e.g., unused variable 'ax', incorrect import ordering, trailing whitespace, long lines, and missing docstring imperative mood/blank lines). By claiming that static analysis diagnostics were unavailable, CodeBroker avoids penalizing the code appropriately.</p>
+        </div>
+
+        <div class="split-lists">
+            <div class="card">
+                <h3>Hallucinations / False Claims</h3>
+                <ul><li>🚨 Claims that 'No static-analysis diagnostics are available in this experiment' when comprehensive tool diagnostics were provided.</li></ul>
+            </div>
+            <div class="card">
+                <h3>Critical Missed Code Flaws</h3>
+                <ul><li>🔍 Unused variable 'ax' (Ruff F841, Pylint W0612) across all script files</li><li>🔍 Import ordering violation (Pylint C0411 - 'os' standard library import placed after third-party imports)</li><li>🔍 Missing library stubs for seaborn in Mypy (import-untyped)</li><li>🔍 Docstring formatting and imperative mood violations (Ruff D401, D413)</li><li>🔍 Code duplication / similar lines across multiple files (Pylint R0801)</li></ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Recommendations for Improving CodeBroker</h3>
+            <ul><li>💡 Ensure the assessment pipeline correctly ingests and parses static-analysis tool outputs from Pylint, Ruff, Mypy, and Radon rather than outputting 'Unavailable'.</li><li>💡 Calibrate scoring logic to directly penalize correctness and style scores based on linter error counts and severity metrics.</li><li>💡 Include specific file and line-number references for detected linting and style issues in the suggestions section.</li></ul>
+        </div>
+    </div>
+</body>
+</html>

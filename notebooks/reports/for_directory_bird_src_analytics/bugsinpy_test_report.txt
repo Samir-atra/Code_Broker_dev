@@ -1,0 +1,1 @@
+No automated test files found for /home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics. Test coverage is 0.0%.

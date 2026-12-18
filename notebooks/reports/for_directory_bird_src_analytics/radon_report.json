@@ -31,10 +31,10 @@
         "type": "function",
         "rank": "A",
         "endline": 46,
-        "lineno": 13,
-        "complexity": 1,
         "name": "plot_common_name_distribution",
         "col_offset": 0,
+        "complexity": 1,
+        "lineno": 13,
         "closures": []
       }
     ],
@@ -43,10 +43,10 @@
         "type": "function",
         "rank": "A",
         "endline": 46,
-        "lineno": 13,
-        "complexity": 1,
         "name": "plot_scientific_name_distribution",
         "col_offset": 0,
+        "complexity": 1,
+        "lineno": 13,
         "closures": []
       }
     ],
@@ -55,10 +55,10 @@
         "type": "function",
         "rank": "A",
         "endline": 46,
-        "lineno": 13,
-        "complexity": 1,
         "name": "plot_class_name_distribution",
         "col_offset": 0,
+        "complexity": 1,
+        "lineno": 13,
         "closures": []
       }
     ],
@@ -67,10 +67,10 @@
         "type": "function",
         "rank": "A",
         "endline": 41,
-        "lineno": 13,
-        "complexity": 1,
         "name": "plot_latitude_distribution",
         "col_offset": 0,
+        "complexity": 1,
+        "lineno": 13,
         "closures": []
       }
     ],
@@ -79,10 +79,10 @@
         "type": "function",
         "rank": "A",
         "endline": 47,
-        "lineno": 13,
-        "complexity": 1,
         "name": "plot_class_distribution",
         "col_offset": 0,
+        "complexity": 1,
+        "lineno": 13,
         "closures": []
       }
     ],
@@ -91,10 +91,10 @@
         "type": "function",
         "rank": "A",
         "endline": 41,
-        "lineno": 13,
-        "complexity": 1,
         "name": "plot_longitude_distribution",
         "col_offset": 0,
+        "complexity": 1,
+        "lineno": 13,
         "closures": []
       }
     ]

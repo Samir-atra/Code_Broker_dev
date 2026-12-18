@@ -1,0 +1,362 @@
+{
+  "target": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization",
+  "selected_rules": [
+    "D"
+  ],
+  "ruff_exit_code": 1,
+  "violation_count": 14,
+  "rule_counts": {
+    "D": 14
+  },
+  "ruff_score": 30.0,
+  "findings": [
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 20
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/date_congestion.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 15
+      },
+      "message": "First line of docstring should be in imperative mood: \"Generates a plot of entrance congestion rate against date.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 20,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 17
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/date_congestion.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 20
+            },
+            "location": {
+              "column": 1,
+              "row": 20
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 17
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 20,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 73,
+        "row": 97
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/date_congestion.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 97
+      },
+      "message": "First line of docstring should be in imperative mood: \"Main entry point for the date-congestion visualization script.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 97,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 20
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/time_congestion.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 15
+      },
+      "message": "First line of docstring should be in imperative mood: \"Generates a plot of entrance congestion rate against video time.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 20,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 17
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/time_congestion.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 20
+            },
+            "location": {
+              "column": 1,
+              "row": 20
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 17
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 20,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 57,
+        "row": 95
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/time_congestion.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 95
+      },
+      "message": "First line of docstring should be in imperative mood: \"Main entry point for the visualization script.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 95,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 18
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 13
+      },
+      "message": "First line of docstring should be in imperative mood: \"Generates congestion plots for each day in the dataset.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 18,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 15
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 18
+            },
+            "location": {
+              "column": 1,
+              "row": 18
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 15
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 18,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D100",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public module",
+      "name": "undocumented-public-module",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 15
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 9
+      },
+      "message": "First line of docstring should be in imperative mood: \"Generates downsampled line plots (average of N elements).\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 15,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 11
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 15
+            },
+            "location": {
+              "column": 1,
+              "row": 15
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 11
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 15,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    },
+    {
+      "cell": null,
+      "code": "D100",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_line.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public module",
+      "name": "undocumented-public-module",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 8,
+        "row": 13
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_line.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 8
+      },
+      "message": "First line of docstring should be in imperative mood: \"Generates continuous line plots for the full range of data.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 13,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D413",
+      "end_location": {
+        "column": 9,
+        "row": 10
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_line.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "\n    ",
+            "end_location": {
+              "column": 5,
+              "row": 13
+            },
+            "location": {
+              "column": 1,
+              "row": 13
+            }
+          }
+        ],
+        "message": "Add blank line after \"Args\""
+      },
+      "location": {
+        "column": 5,
+        "row": 10
+      },
+      "message": "Missing blank line after last section (\"Args\")",
+      "name": "missing-blank-line-after-last-section",
+      "noqa_row": 13,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section"
+    }
+  ],
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 20\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/date_congestion.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 15\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Generates a plot of entrance congestion rate against date.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 20,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 17\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/date_congestion.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 20\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 20\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 17\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 20,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 73,\n      \"row\": 97\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/date_congestion.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 97\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Main entry point for the date-congestion visualization script.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 97,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 20\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/time_congestion.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 15\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Generates a plot of entrance congestion rate against video time.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 20,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 17\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/time_congestion.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 20\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 20\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 17\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 20,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 57,\n      \"row\": 95\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/time_congestion.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 95\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Main entry point for the visualization script.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 95,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 18\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 13\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Generates congestion plots for each day in the dataset.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 18,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 15\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 18\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 18\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 15\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 18,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 15\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 9\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Generates downsampled line plots (average of N elements).\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 15,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 11\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 15\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 15\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 11\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 15,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_line.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 8,\n      \"row\": 13\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_line.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 8\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Generates continuous line plots for the full range of data.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 13,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D413\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 10\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_line.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\n    \",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 13\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 13\n          }\n        }\n      ],\n      \"message\": \"Add blank line after \\\"Args\\\"\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 10\n    },\n    \"message\": \"Missing blank line after last section (\\\"Args\\\")\",\n    \"name\": \"missing-blank-line-after-last-section\",\n    \"noqa_row\": 13,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/missing-blank-line-after-last-section\"\n  }\n]",
+  "ruff_error": "\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`incorrect-blank-line-before-class` (D203) and `blank-line-before-class` (D211) are incompatible. Ignoring `incorrect-blank-line-before-class`.\u001b[0m\n\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`multi-line-summary-first-line` (D212) and `multi-line-summary-second-line` (D213) are incompatible. Ignoring `multi-line-summary-second-line`.\u001b[0m\n"
+}

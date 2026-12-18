@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeBroker Quality Meta-Assessment (Ollama (llama3.2:1b)) - MCP_server</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f8f9fa;
+            color: #2c3e50;
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+        }
+        .header {
+            border-bottom: 3px solid #10a37f;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .overall-badge {
+            background: #e74c3c;
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            padding: 12px 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .card {
+            background: #fcfcfc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #edf2f7;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+        }
+        .card-header h3 {
+            margin: 0;
+            color: #2c3e50;
+        }
+        .badge {
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 6px;
+        }
+        .split-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        ul {
+            margin: 6px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .callout {
+            background: #ebf8ff;
+            border-left: 4px solid #10a37f;
+            padding: 15px 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1 style="margin: 0; color: #1a202c;">CodeBroker Quality Evaluation</h1>
+                <p style="margin: 5px 0 0 0; color: #718096;">Evaluated Code Target: <code>MCP_server</code> | Judge: <strong>Ollama (llama3.2:1b)</strong></p>
+            </div>
+            <div class="overall-badge">
+                61.4%
+                <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: normal; text-align: center;">Quality Score</div>
+            </div>
+        </div>
+
+        <div class="callout">
+            <h3 style="margin-top: 0; color: #2b6cb0;">Executive Summary</h3>
+            <p style="margin-bottom: 0;">CodeBroker report is a comprehensive evaluation of the code's structure, maintainability, style, and correctness. It provides actionable suggestions for improvement, but lacks concrete implementation guidance.</p>
+        </div>
+
+        <h2>Dimension Breakdown</h2>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Faithfulness & Grounding</h3>
+                <span class="badge" style="background: #e74c3c;">60.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> Faithfulness & Grounding (Weight: 0.25) + Completeness & Coverage (Weight: 0.2) + Actionability & Specificity (Weight: 0.25) + Scoring Calibration & Consistency (Weight: 0.15) [Capped at 65.0%: Report is a static-only dump or boilerplate-stub output lacking semantic verification of code behavior.] [Capped at 60.0%: Ungrounded report: lacks concrete deterministic static-analysis rule codes or multi-tool citations.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>None noted</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ [Deterministic Enforcement] Report is a static-only dump or boilerplate-stub output lacking semantic verification of code behavior.</li><li>⚠️ [Deterministic Enforcement] Ungrounded report: lacks concrete deterministic static-analysis rule codes or multi-tool citations.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Completeness & Coverage</h3>
+                <span class="badge" style="background: #f39c12;">65.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> Completeness & Coverage (Weight: 0.2) + Actionability & Specificity (Weight: 0.25) + Scoring Calibration & Consistency (Weight: 0.15) [Capped at 65.0%: Missing substantive Code Description or contains boilerplate stubs instead of architectural/technical synthesis.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>None noted</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ [Deterministic Enforcement] Missing substantive Code Description or contains boilerplate stubs instead of architectural/technical synthesis.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Actionability & Specificity</h3>
+                <span class="badge" style="background: #e74c3c;">55.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> Actionability & Specificity (Weight: 0.25) + Correctness % and Style % scores (and sub-dimension scores) (Weight: 0.15) [Capped at 55.0%: Missing code-specific Suggested Improvements; generic or boilerplate guidance is not actionable.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>None noted</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ [Deterministic Enforcement] Missing code-specific Suggested Improvements; generic or boilerplate guidance is not actionable.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Scoring Calibration</h3>
+                <span class="badge" style="background: #e74c3c;">60.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> Scoring Calibration & Consistency (Weight: 0.15) [Capped at 60.0%: Ungrounded report: scores lack verifiable deterministic static-analysis evidence.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>None noted</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ [Deterministic Enforcement] Ungrounded report: scores lack verifiable deterministic static-analysis evidence.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Structure & Adherence</h3>
+                <span class="badge" style="background: #f39c12;">70.8%</span>
+            </div>
+            <p><strong>Rationale:</strong> Structure & Adherence (Weight: 0.15) + Correctness % and Style % scores (and sub-dimension scores) (Weight: 0.1) [Capped at 70.8%: Only 17/24 required headings have substantive non-stub content.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>None noted</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ [Deterministic Enforcement] Only 17/24 required headings have substantive non-stub content.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="card">
+            <h3>CodeBroker Scores Critique</h3>
+            <p>]=</p>
+        </div>
+
+        <div class="split-lists">
+            <div class="card">
+                <h3>Hallucinations / False Claims</h3>
+                <ul><li>None detected (Report was faithful).</li></ul>
+            </div>
+            <div class="card">
+                <h3>Critical Missed Code Flaws</h3>
+                <ul><li>No critical missed issues identified.</li></ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Recommendations for Improving CodeBroker</h3>
+            <ul><li>💡 Fix Stdout Pollution: Remove stray debug statements from csv_reader.py</li><li>💡 Add Automated Tests: Implement comprehensive test suites covering app.py endpoints and csv_reader.py functionality across valid files, missing files, and malformed inputs</li></ul>
+        </div>
+    </div>
+</body>
+</html>

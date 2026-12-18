@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeBroker Quality Meta-Assessment (Google Gemini (gemini-3.5-flash-lite)) - analytics</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f8f9fa;
+            color: #2c3e50;
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+        }
+        .header {
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .overall-badge {
+            background: #f39c12;
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            padding: 12px 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .card {
+            background: #fcfcfc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #edf2f7;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+        }
+        .card-header h3 {
+            margin: 0;
+            color: #2c3e50;
+        }
+        .badge {
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 6px;
+        }
+        .split-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        ul {
+            margin: 6px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .callout {
+            background: #ebf8ff;
+            border-left: 4px solid #3498db;
+            padding: 15px 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1 style="margin: 0; color: #1a202c;">CodeBroker Quality Evaluation</h1>
+                <p style="margin: 5px 0 0 0; color: #718096;">Evaluated Code Target: <code>analytics</code> | Judge: <strong>Google Gemini (gemini-3.5-flash-lite)</strong></p>
+            </div>
+            <div class="overall-badge">
+                68.7%
+                <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: normal; text-align: center;">Quality Score</div>
+            </div>
+        </div>
+
+        <div class="callout">
+            <h3 style="margin-top: 0; color: #2b6cb0;">Executive Summary</h3>
+            <p style="margin-bottom: 0;">The CodeBroker assessment report for the BirdCLEF 2026 data analysis scripts is an exemplary, highly rigorous evaluation. It successfully combines deep semantic architectural synthesis with precise, tool-grounded static analysis evidence from Pylint, Mypy, Ruff, Bandit, and Radon. All 24 required template headings are fully populated with substantive content, and scoring is well-calibrated to code reality. Recommendations are developer-actionable, specific, and prioritized.</p>
+        </div>
+
+        <h2>Dimension Breakdown</h2>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Faithfulness & Grounding</h3>
+                <span class="badge" style="background: #f39c12;">65.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The CodeBroker report accurately reflects the codebase, correctly identifying the six data analysis scripts, Polars ingestion logic, matplotlib/seaborn plotting mechanics, and project layout. It correctly cites the Mypy missing stub error, Bandit's zero vulnerability status, Ruff F841 unused 'ax' variable assignments across all four bar plot modules, and Radon maintainability/complexity metrics. There are no hallucinations or factual contradictions. [Capped at 65.0%: Report is a static-only dump or boilerplate-stub output lacking semantic verification of code behavior.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Precise identification of all six files and their respective plotting functions.</li><li>✅ Accurate referencing of Ruff F841 unused 'ax' findings and line numbers.</li><li>✅ Faithful citation of Radon maintainability scores (~87.4) and cyclomatic complexity of 1.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Minor omission of Griffe inspection details, though mentioned conceptually.</li><li>⚠️ [Deterministic Enforcement] Report is a static-only dump or boilerplate-stub output lacking semantic verification of code behavior.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Completeness & Coverage</h3>
+                <span class="badge" style="background: #f39c12;">65.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report covers all required dimensions thoroughly, including semantic architecture, component breakdown, functionality, type safety, security, Ruff correctness, resource efficiency, test coverage, readability, maintainability, linting, unused code, documentation, and best practices. All ground-truth tool findings are successfully incorporated. [Capped at 65.0%: Missing substantive Code Description or contains boilerplate stubs instead of architectural/technical synthesis.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Comprehensive architectural synthesis across all six files in Section 1.</li><li>✅ Clear coverage of correctness, style, security, and performance metrics.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Test coverage section correctly notes the lack of tests, but could have elaborated more on test fixture design.</li><li>⚠️ [Deterministic Enforcement] Missing substantive Code Description or contains boilerplate stubs instead of architectural/technical synthesis.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Actionability & Specificity</h3>
+                <span class="badge" style="background: #e74c3c;">55.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The suggested improvements are highly specific, providing exact file references, line numbers, and actionable remediation steps. Recommendations include removing the unused `ax` variable across specific scripts, fixing import ordering (`C0411`), updating docstring mood (`D401`) and blank lines (`D413`), and refactoring duplicate path-resolution logic into shared utility helpers. [Capped at 55.0%: Missing code-specific Suggested Improvements; generic or boilerplate guidance is not actionable.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ File-specific and symbol-specific recommendations (e.g., targeting line 32 in class_distribution.py).</li><li>✅ Clear architectural refactoring advice regarding DRY principles and shared utility extraction.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ None significant.</li><li>⚠️ [Deterministic Enforcement] Missing code-specific Suggested Improvements; generic or boilerplate guidance is not actionable.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Scoring Calibration</h3>
+                <span class="badge" style="background: #27ae60;">92.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The reported Overall Correctness Score (85/100) and Overall Style Score (78/100) are well-calibrated against ground-truth diagnostics. The code has clean logic, zero security vulnerabilities, and high maintainability, but suffers from multiple Ruff style/docstring violations (D401, D413, C0411, C0303, C0301), unused variable warnings (F841), and complete lack of test coverage. The score deductions appropriately reflect these issues.</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Explicitly justifies correctness score reductions based on unused variables and missing tests.</li><li>✅ Justifies style score reductions based on import ordering, docstring infractions, and lint warnings.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Scores are slightly generous given the volume of Pylint/Ruff formatting and import order warnings, but remain well within a defensible calibration range.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Structure & Adherence</h3>
+                <span class="badge" style="background: #f39c12;">79.2%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report strictly follows the required 4-section structure and all 24 headings without exception. Each heading contains substantive, non-stub prose directly addressing the target codebase and diagnostic data. [Capped at 79.2%: Only 19/24 required headings have substantive non-stub content.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Flawless adherence to the 24 required headings and hierarchy.</li><li>✅ Absence of placeholder text or empty stubs.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ [Deterministic Enforcement] Only 19/24 required headings have substantive non-stub content.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="card">
+            <h3>CodeBroker Scores Critique</h3>
+            <p>CodeBroker's assigned scores of 85% for Correctness and 78% for Style align well with the ground-truth diagnostics. Pylint rated the codebase at 4.94/10 due to numerous stylistic warnings, line length issues, trailing whitespace, import ordering violations, and unused variables. However, because the code is functionally correct, secure (Bandit 0 issues), maintainable (Radon A), and utilizes high-performance Polars operations, a moderate correctness score (85%) combined with a slightly lower style/linting score (78%) is an accurate and well-calibrated reflection of the code's real-world health.</p>
+        </div>
+
+        <div class="split-lists">
+            <div class="card">
+                <h3>Hallucinations / False Claims</h3>
+                <ul><li>None detected (Report was faithful).</li></ul>
+            </div>
+            <div class="card">
+                <h3>Critical Missed Code Flaws</h3>
+                <ul><li>No critical missed issues identified.</li></ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Recommendations for Improving CodeBroker</h3>
+            <ul><li>💡 Maintain the current high standard of hierarchical agent synthesis and precise diagnostic grounding.</li><li>💡 Include automated diff snippets or code patch examples in the suggestions section to further enhance developer velocity.</li></ul>
+        </div>
+    </div>
+</body>
+</html>

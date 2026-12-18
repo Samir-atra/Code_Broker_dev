@@ -1,0 +1,159 @@
+{
+  "target": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics",
+  "selected_rules": [
+    "F",
+    "B",
+    "BLE",
+    "PERF"
+  ],
+  "ruff_exit_code": 1,
+  "violation_count": 4,
+  "rule_counts": {
+    "F": 4
+  },
+  "ruff_score": 80.0,
+  "findings": [
+    {
+      "cell": null,
+      "code": "F841",
+      "end_location": {
+        "column": 7,
+        "row": 32
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_distribution.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 10,
+              "row": 32
+            },
+            "location": {
+              "column": 5,
+              "row": 32
+            }
+          }
+        ],
+        "message": "Remove assignment to unused variable `ax`"
+      },
+      "location": {
+        "column": 5,
+        "row": 32
+      },
+      "message": "Local variable `ax` is assigned to but never used",
+      "name": "unused-variable",
+      "noqa_row": 32,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+    },
+    {
+      "cell": null,
+      "code": "F841",
+      "end_location": {
+        "column": 7,
+        "row": 31
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_name_distribution.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 10,
+              "row": 31
+            },
+            "location": {
+              "column": 5,
+              "row": 31
+            }
+          }
+        ],
+        "message": "Remove assignment to unused variable `ax`"
+      },
+      "location": {
+        "column": 5,
+        "row": 31
+      },
+      "message": "Local variable `ax` is assigned to but never used",
+      "name": "unused-variable",
+      "noqa_row": 31,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+    },
+    {
+      "cell": null,
+      "code": "F841",
+      "end_location": {
+        "column": 7,
+        "row": 31
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/common_name_distribution.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 10,
+              "row": 31
+            },
+            "location": {
+              "column": 5,
+              "row": 31
+            }
+          }
+        ],
+        "message": "Remove assignment to unused variable `ax`"
+      },
+      "location": {
+        "column": 5,
+        "row": 31
+      },
+      "message": "Local variable `ax` is assigned to but never used",
+      "name": "unused-variable",
+      "noqa_row": 31,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+    },
+    {
+      "cell": null,
+      "code": "F841",
+      "end_location": {
+        "column": 7,
+        "row": 31
+      },
+      "filename": "/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/scientific_name_distribution.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 10,
+              "row": 31
+            },
+            "location": {
+              "column": 5,
+              "row": 31
+            }
+          }
+        ],
+        "message": "Remove assignment to unused variable `ax`"
+      },
+      "location": {
+        "column": 5,
+        "row": 31
+      },
+      "message": "Local variable `ax` is assigned to but never used",
+      "name": "unused-variable",
+      "noqa_row": 31,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+    }
+  ],
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"F841\",\n    \"end_location\": {\n      \"column\": 7,\n      \"row\": 32\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_distribution.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 10,\n            \"row\": 32\n          },\n          \"location\": {\n            \"column\": 5,\n            \"row\": 32\n          }\n        }\n      ],\n      \"message\": \"Remove assignment to unused variable `ax`\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 32\n    },\n    \"message\": \"Local variable `ax` is assigned to but never used\",\n    \"name\": \"unused-variable\",\n    \"noqa_row\": 32,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-variable\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"F841\",\n    \"end_location\": {\n      \"column\": 7,\n      \"row\": 31\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/class_name_distribution.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 10,\n            \"row\": 31\n          },\n          \"location\": {\n            \"column\": 5,\n            \"row\": 31\n          }\n        }\n      ],\n      \"message\": \"Remove assignment to unused variable `ax`\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 31\n    },\n    \"message\": \"Local variable `ax` is assigned to but never used\",\n    \"name\": \"unused-variable\",\n    \"noqa_row\": 31,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-variable\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"F841\",\n    \"end_location\": {\n      \"column\": 7,\n      \"row\": 31\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/common_name_distribution.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 10,\n            \"row\": 31\n          },\n          \"location\": {\n            \"column\": 5,\n            \"row\": 31\n          }\n        }\n      ],\n      \"message\": \"Remove assignment to unused variable `ax`\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 31\n    },\n    \"message\": \"Local variable `ax` is assigned to but never used\",\n    \"name\": \"unused-variable\",\n    \"noqa_row\": 31,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-variable\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"F841\",\n    \"end_location\": {\n      \"column\": 7,\n      \"row\": 31\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Bird_CLEF_dev/src/analytics/scientific_name_distribution.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 10,\n            \"row\": 31\n          },\n          \"location\": {\n            \"column\": 5,\n            \"row\": 31\n          }\n        }\n      ],\n      \"message\": \"Remove assignment to unused variable `ax`\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 31\n    },\n    \"message\": \"Local variable `ax` is assigned to but never used\",\n    \"name\": \"unused-variable\",\n    \"noqa_row\": 31,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-variable\"\n  }\n]",
+  "ruff_error": ""
+}

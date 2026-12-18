@@ -12,9 +12,9 @@
         "rank": "D",
         "name": "classify_value",
         "complexity": 27,
-        "endline": 81,
         "col_offset": 0,
         "lineno": 26,
+        "endline": 81,
         "closures": []
       },
       {
@@ -22,9 +22,9 @@
         "rank": "A",
         "name": "use_placeholder_password",
         "complexity": 1,
-        "endline": 13,
         "col_offset": 0,
         "lineno": 10,
+        "endline": 13,
         "closures": []
       },
       {
@@ -32,9 +32,9 @@
         "rank": "A",
         "name": "use_weak_digest",
         "complexity": 1,
-        "endline": 18,
         "col_offset": 0,
         "lineno": 16,
+        "endline": 18,
         "closures": []
       },
       {
@@ -42,9 +42,9 @@
         "rank": "A",
         "name": "evaluate_fixed_expression",
         "complexity": 1,
-        "endline": 23,
         "col_offset": 0,
         "lineno": 21,
+        "endline": 23,
         "closures": []
       }
     ]

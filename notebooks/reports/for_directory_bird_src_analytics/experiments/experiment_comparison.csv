@@ -1,5 +1,5 @@
 Experiment,Structural completeness (%),Runtime (s),Status,Faithfulness (%),Completeness (%),Actionability (%),Calibration (%),Structure (%),Mean quality (%)
-static_only,100.0,23.857768517002114,ok,100.0,90.0,85.0,100.0,100.0,95.0
-ungrounded_single_gemini,100.0,6.905995741999504,ok,60.0,75.0,85.0,70.0,100.0,78.0
-grounded_single_gemini,100.0,219.29481575300088,ok,98.0,95.0,96.0,95.0,100.0,96.8
-ungrounded_multiagent,100.0,13.294058710001991,ok,60.0,85.0,90.0,75.0,100.0,82.0
+static_only,33.333333333333336,25.689836819999982,ok,95.0,85.0,80.0,90.0,90.0,88.0
+ungrounded_single_gemini,100.0,14.207425602999137,ok,60.0,85.0,90.0,75.0,100.0,82.0
+grounded_single_gemini,100.0,23.368164101999355,ok,98.0,95.0,96.0,95.0,100.0,96.8
+ungrounded_multiagent,100.0,42.31079420599963,"Quality evaluation failed: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",,,,,,

@@ -1,0 +1,89 @@
+{
+  "target": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization",
+  "selected_rules": [
+    "F",
+    "B",
+    "BLE",
+    "PERF"
+  ],
+  "ruff_exit_code": 1,
+  "violation_count": 2,
+  "rule_counts": {
+    "B": 2
+  },
+  "ruff_score": 90.0,
+  "findings": [
+    {
+      "cell": null,
+      "code": "B007",
+      "end_location": {
+        "column": 21,
+        "row": 66
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": "_label",
+            "end_location": {
+              "column": 21,
+              "row": 66
+            },
+            "location": {
+              "column": 16,
+              "row": 66
+            }
+          }
+        ],
+        "message": "Rename unused `label` to `_label`"
+      },
+      "location": {
+        "column": 16,
+        "row": 66
+      },
+      "message": "Loop control variable `label` not used within loop body",
+      "name": "unused-loop-control-variable",
+      "noqa_row": 66,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/unused-loop-control-variable"
+    },
+    {
+      "cell": null,
+      "code": "B905",
+      "end_location": {
+        "column": 77,
+        "row": 66
+      },
+      "filename": "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py",
+      "fix": {
+        "applicability": "unsafe",
+        "edits": [
+          {
+            "content": ", strict=False",
+            "end_location": {
+              "column": 76,
+              "row": 66
+            },
+            "location": {
+              "column": 76,
+              "row": 66
+            }
+          }
+        ],
+        "message": "Add explicit value for parameter `strict=`"
+      },
+      "location": {
+        "column": 25,
+        "row": 66
+      },
+      "message": "`zip()` without an explicit `strict=` parameter",
+      "name": "zip-without-explicit-strict",
+      "noqa_row": 66,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/zip-without-explicit-strict"
+    }
+  ],
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"B007\",\n    \"end_location\": {\n      \"column\": 21,\n      \"row\": 66\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"_label\",\n          \"end_location\": {\n            \"column\": 21,\n            \"row\": 66\n          },\n          \"location\": {\n            \"column\": 16,\n            \"row\": 66\n          }\n        }\n      ],\n      \"message\": \"Rename unused `label` to `_label`\"\n    },\n    \"location\": {\n      \"column\": 16,\n      \"row\": 66\n    },\n    \"message\": \"Loop control variable `label` not used within loop body\",\n    \"name\": \"unused-loop-control-variable\",\n    \"noqa_row\": 66,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-loop-control-variable\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"B905\",\n    \"end_location\": {\n      \"column\": 77,\n      \"row\": 66\n    },\n    \"filename\": \"/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \", strict=False\",\n          \"end_location\": {\n            \"column\": 76,\n            \"row\": 66\n          },\n          \"location\": {\n            \"column\": 76,\n            \"row\": 66\n          }\n        }\n      ],\n      \"message\": \"Add explicit value for parameter `strict=`\"\n    },\n    \"location\": {\n      \"column\": 25,\n      \"row\": 66\n    },\n    \"message\": \"`zip()` without an explicit `strict=` parameter\",\n    \"name\": \"zip-without-explicit-strict\",\n    \"noqa_row\": 66,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/zip-without-explicit-strict\"\n  }\n]",
+  "ruff_error": ""
+}

@@ -1,7 +1,16 @@
-************* Module code_broker.agents
-/tmp/tmpd4gc3c9v/src/code_broker/agents.py:116:0: C0304: Final newline missing (missing-final-newline)
-/tmp/tmpd4gc3c9v/src/code_broker/agents.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+************* Module code_broker.main
+/tmp/tmpn64q0vjt/src/code_broker/main.py:14:0: C0303: Trailing whitespace (trailing-whitespace)
+/tmp/tmpn64q0vjt/src/code_broker/main.py:40:0: C0303: Trailing whitespace (trailing-whitespace)
+/tmp/tmpn64q0vjt/src/code_broker/main.py:46:0: C0303: Trailing whitespace (trailing-whitespace)
+/tmp/tmpn64q0vjt/src/code_broker/main.py:50:0: C0303: Trailing whitespace (trailing-whitespace)
+/tmp/tmpn64q0vjt/src/code_broker/main.py:71:0: C0303: Trailing whitespace (trailing-whitespace)
+/tmp/tmpn64q0vjt/src/code_broker/main.py:76:0: C0304: Final newline missing (missing-final-newline)
+/tmp/tmpn64q0vjt/src/code_broker/main.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+/tmp/tmpn64q0vjt/src/code_broker/main.py:30:4: W0702: No exception type(s) specified (bare-except)
+/tmp/tmpn64q0vjt/src/code_broker/main.py:27:8: W0612: Unused variable 'session' (unused-variable)
+/tmp/tmpn64q0vjt/src/code_broker/main.py:66:0: C0116: Missing function or method docstring (missing-function-docstring)
+/tmp/tmpn64q0vjt/src/code_broker/main.py:67:4: C0415: Import outside toplevel (sys) (import-outside-toplevel)
 
------------------------------------
-Your code has been rated at 8.18/10
+------------------------------------------------------------------
+Your code has been rated at 7.50/10 (previous run: 7.50/10, +0.00)
 

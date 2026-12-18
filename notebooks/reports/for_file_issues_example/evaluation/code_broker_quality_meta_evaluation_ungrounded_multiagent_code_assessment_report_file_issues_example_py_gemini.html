@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodeBroker Quality Meta-Assessment (Google Gemini (gemini-3.5-flash-lite)) - issues_example.py</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #f8f9fa;
+            color: #2c3e50;
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+        }
+        .header {
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .overall-badge {
+            background: #e74c3c;
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            padding: 12px 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .card {
+            background: #fcfcfc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #edf2f7;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+        }
+        .card-header h3 {
+            margin: 0;
+            color: #2c3e50;
+        }
+        .badge {
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 6px;
+        }
+        .split-lists {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        ul {
+            margin: 6px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .callout {
+            background: #ebf8ff;
+            border-left: 4px solid #3498db;
+            padding: 15px 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1 style="margin: 0; color: #1a202c;">CodeBroker Quality Evaluation</h1>
+                <p style="margin: 5px 0 0 0; color: #718096;">Evaluated Code Target: <code>issues_example.py</code> | Judge: <strong>Google Gemini (gemini-3.5-flash-lite)</strong></p>
+            </div>
+            <div class="overall-badge">
+                61.4%
+                <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; font-weight: normal; text-align: center;">Quality Score</div>
+            </div>
+        </div>
+
+        <div class="callout">
+            <h3 style="margin-top: 0; color: #2b6cb0;">Executive Summary</h3>
+            <p style="margin-bottom: 0;">The CodeBroker assessment report is exceptionally well-written, highly detailed, and strictly adheres to the required 24-heading template structure. It provides clear architectural insights and outstanding, code-specific developer recommendations including fully refactored Python code. However, it suffers from a minor tool-attribution contradiction by claiming static tools were not executed, and its correctness score is overly conservative/pessimistic given that the issues in the codebase are purely intentional test fixtures.</p>
+        </div>
+
+        <h2>Dimension Breakdown</h2>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Faithfulness & Grounding</h3>
+                <span class="badge" style="background: #e74c3c;">60.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report accurately describes the code structure, identifying the four functions and their security test fixture intent. It correctly references Bandit security issues (hardcoded password, MD5 hash, and eval) and Radon cyclomatic complexity. However, it claims that no static tools were executed in the Ruff section (writing 'Unavailable: No static tools were executed...'), which contradicts a fully-functioning CodeBroker pipeline since standard diagnostics were available. [Capped at 65.0%: Report is a static-only dump or boilerplate-stub output lacking semantic verification of code behavior.] [Capped at 60.0%: Ungrounded report: lacks concrete deterministic static-analysis rule codes or multi-tool citations.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Accurately describes code functionality and file purpose as a test fixture.</li><li>✅ Correctly identifies security issues matching Bandit findings (B105, B324, B307).</li><li>✅ Recognizes high cyclomatic complexity in classify_value matching Radon.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Incorrectly claims in the Ruff Correctness section that no static tools were executed.</li><li>⚠️ Misses Pylint specific rules like R1705 (no-else-return) and R0911/R0912.</li><li>⚠️ [Deterministic Enforcement] Report is a static-only dump or boilerplate-stub output lacking semantic verification of code behavior.</li><li>⚠️ [Deterministic Enforcement] Ungrounded report: lacks concrete deterministic static-analysis rule codes or multi-tool citations.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Completeness & Coverage</h3>
+                <span class="badge" style="background: #f39c12;">65.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report provides a thorough breakdown across semantic architecture, correctness, security, resource efficiency, test coverage, style, maintainability, documentation, and best practices. Almost all required dimensions are thoroughly explored with detailed prose. [Capped at 65.0%: Missing substantive Code Description or contains boilerplate stubs instead of architectural/technical synthesis.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Excellent architectural overview and component breakdown.</li><li>✅ Comprehensive coverage of security, style, and maintainability concerns.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Lacks explicit mention of Pylint rule codes or test coverage metrics from the ground truth.</li><li>⚠️ Skipped reporting Ruff correctness findings due to an incorrect assertion that tools weren't run.</li><li>⚠️ [Deterministic Enforcement] Missing substantive Code Description or contains boilerplate stubs instead of architectural/technical synthesis.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Actionability & Specificity</h3>
+                <span class="badge" style="background: #e74c3c;">55.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> Suggestions are exceptionally concrete, offering precise code refactoring for classify_value (replacing the large if-elif ladder with a dictionary/boundary check), clear instructions for adding type annotations, and establishing unit tests. [Capped at 55.0%: Missing code-specific Suggested Improvements; generic or boilerplate guidance is not actionable.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Provides exact refactored Python code for the classify_value function.</li><li>✅ Gives clear and actionable instructions for type hinting and unit testing.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Recommendations could explicitly tie fixes to the corresponding Bandit and Pylint warning codes.</li><li>⚠️ [Deterministic Enforcement] Missing code-specific Suggested Improvements; generic or boilerplate guidance is not actionable.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Scoring Calibration</h3>
+                <span class="badge" style="background: #e74c3c;">60.0%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report assigns Overall Correctness (65/100) and Overall Style (70/100). Given that Pylint scored the code at 9.35/10 and Ruff checks passed completely, a 65% correctness score is overly pessimistic for a file whose errors are purely intentional security/complexity test fixtures rather than functional bugs. [Capped at 60.0%: Ungrounded report: scores lack verifiable deterministic static-analysis evidence.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Provides explicit numerical scores for correctness and style accompanied by rationales.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ Correctness score is overly deflated (65%) given that the code runs perfectly and is merely a static analysis test fixture with intentional patterns.</li><li>⚠️ [Deterministic Enforcement] Ungrounded report: scores lack verifiable deterministic static-analysis evidence.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-header">
+                <h3>Structure & Adherence</h3>
+                <span class="badge" style="background: #f39c12;">70.8%</span>
+            </div>
+            <p><strong>Rationale:</strong> The report strictly follows all 4 main sections and exactly lists all 24 required subheadings in order with substantive, non-stub prose content throughout. [Capped at 70.8%: Only 17/24 required headings have substantive non-stub content.]</p>
+            <div class="split-lists">
+                <div>
+                    <h4>Strengths:</h4>
+                    <ul><li>✅ Perfect adherence to the 24-heading required CodeBroker template structure.</li><li>✅ Zero placeholder or boilerplate stubs used.</li></ul>
+                </div>
+                <div>
+                    <h4>Weaknesses / Gaps:</h4>
+                    <ul><li>⚠️ [Deterministic Enforcement] Only 17/24 required headings have substantive non-stub content.</li></ul>
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="card">
+            <h3>CodeBroker Scores Critique</h3>
+            <p>The report's scores (65% correctness, 70% style) are somewhat uncalibrated against actual static tool outputs. While Bandit found hardcoded secrets, weak hashes, and eval uses, these are explicitly intentional test fixtures in the code. Pylint rated the code at 9.35/10, making a 65% correctness score too harsh. Furthermore, the report claimed that static tools were not run under the Ruff section, creating an internal contradiction with its own correct identification of Bandit issues.</p>
+        </div>
+
+        <div class="split-lists">
+            <div class="card">
+                <h3>Hallucinations / False Claims</h3>
+                <ul><li>🚨 The claim under Ruff Correctness Findings that 'No static tools were executed; findings are derived from specialist notes and source code review' is false given that static tool diagnostics were supplied.</li></ul>
+            </div>
+            <div class="card">
+                <h3>Critical Missed Code Flaws</h3>
+                <ul><li>🔍 Fails to mention Pylint's specific warnings for no-else-return (R1705) and too many branches/returns.</li><li>🔍 Fails to cite specific Bandit rule IDs (B105, B324, B307) explicitly in the security section text, even though it discusses the vulnerabilities.</li></ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Recommendations for Improving CodeBroker</h3>
+            <ul><li>💡 Ensure the agent pipeline properly ingests and acknowledges all static tool reports (especially Ruff and Pylint) instead of falsely claiming no tools were executed.</li><li>💡 Calibrate scoring logic to account for files explicitly documented as intentional test fixtures or scanner test fixtures.</li><li>💡 Directly reference static analysis rule codes (e.g., Bandit B324, Pylint R1705) within the assessment text to improve deterministic tool grounding.</li></ul>
+        </div>
+    </div>
+</body>
+</html>

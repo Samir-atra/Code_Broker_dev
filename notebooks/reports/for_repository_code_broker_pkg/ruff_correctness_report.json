@@ -1,5 +1,5 @@
 {
-  "target": "/tmp/tmprysje2zw/src/code_broker",
+  "target": "/tmp/tmpbwkw2br5/src/code_broker/tools.py",
   "selected_rules": [
     "F",
     "B",
@@ -7,83 +7,12 @@
     "PERF"
   ],
   "ruff_exit_code": 1,
-  "violation_count": 5,
+  "violation_count": 3,
   "rule_counts": {
-    "BLE": 3,
-    "F": 2
+    "BLE": 3
   },
-  "ruff_score": 75.0,
+  "ruff_score": 85.0,
   "findings": [
-    {
-      "cell": null,
-      "code": "F841",
-      "end_location": {
-        "column": 16,
-        "row": 27
-      },
-      "filename": "/tmp/tmprysje2zw/src/code_broker/main.py",
-      "fix": {
-        "applicability": "unsafe",
-        "edits": [
-          {
-            "content": "",
-            "end_location": {
-              "column": 19,
-              "row": 27
-            },
-            "location": {
-              "column": 9,
-              "row": 27
-            }
-          }
-        ],
-        "message": "Remove assignment to unused variable `session`"
-      },
-      "location": {
-        "column": 9,
-        "row": 27
-      },
-      "message": "Local variable `session` is assigned to but never used",
-      "name": "unused-variable",
-      "noqa_row": 27,
-      "severity": "error",
-      "url": "https://docs.astral.sh/ruff/rules/unused-variable"
-    },
-    {
-      "cell": null,
-      "code": "F541",
-      "end_location": {
-        "column": 44,
-        "row": 40
-      },
-      "filename": "/tmp/tmprysje2zw/src/code_broker/report.py",
-      "fix": {
-        "applicability": "safe",
-        "edits": [
-          {
-            "content": "\"\ud83c\udf10 Opening report in browser...\"",
-            "end_location": {
-              "column": 44,
-              "row": 40
-            },
-            "location": {
-              "column": 11,
-              "row": 40
-            }
-          }
-        ],
-        "message": "Remove extraneous `f` prefix"
-      },
-      "location": {
-        "column": 11,
-        "row": 40
-      },
-      "message": "f-string without any placeholders",
-      "name": "f-string-missing-placeholders",
-      "noqa_row": 40,
-      "severity": "error",
-      "url": "https://docs.astral.sh/ruff/rules/f-string-missing-placeholders"
-    },
     {
       "cell": null,
       "code": "BLE001",
@@ -91,7 +20,7 @@
         "column": 21,
         "row": 15
       },
-      "filename": "/tmp/tmprysje2zw/src/code_broker/tools.py",
+      "filename": "/tmp/tmpbwkw2br5/src/code_broker/tools.py",
       "fix": null,
       "location": {
         "column": 12,
@@ -110,7 +39,7 @@
         "column": 21,
         "row": 55
       },
-      "filename": "/tmp/tmprysje2zw/src/code_broker/tools.py",
+      "filename": "/tmp/tmpbwkw2br5/src/code_broker/tools.py",
       "fix": null,
       "location": {
         "column": 12,
@@ -129,7 +58,7 @@
         "column": 21,
         "row": 67
       },
-      "filename": "/tmp/tmprysje2zw/src/code_broker/tools.py",
+      "filename": "/tmp/tmpbwkw2br5/src/code_broker/tools.py",
       "fix": null,
       "location": {
         "column": 12,
@@ -142,6 +71,6 @@
       "url": "https://docs.astral.sh/ruff/rules/blind-except"
     }
   ],
-  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"F841\",\n    \"end_location\": {\n      \"column\": 16,\n      \"row\": 27\n    },\n    \"filename\": \"/tmp/tmprysje2zw/src/code_broker/main.py\",\n    \"fix\": {\n      \"applicability\": \"unsafe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 19,\n            \"row\": 27\n          },\n          \"location\": {\n            \"column\": 9,\n            \"row\": 27\n          }\n        }\n      ],\n      \"message\": \"Remove assignment to unused variable `session`\"\n    },\n    \"location\": {\n      \"column\": 9,\n      \"row\": 27\n    },\n    \"message\": \"Local variable `session` is assigned to but never used\",\n    \"name\": \"unused-variable\",\n    \"noqa_row\": 27,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-variable\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"F541\",\n    \"end_location\": {\n      \"column\": 44,\n      \"row\": 40\n    },\n    \"filename\": \"/tmp/tmprysje2zw/src/code_broker/report.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\\\"\ud83c\udf10 Opening report in browser...\\\"\",\n          \"end_location\": {\n            \"column\": 44,\n            \"row\": 40\n          },\n          \"location\": {\n            \"column\": 11,\n            \"row\": 40\n          }\n        }\n      ],\n      \"message\": \"Remove extraneous `f` prefix\"\n    },\n    \"location\": {\n      \"column\": 11,\n      \"row\": 40\n    },\n    \"message\": \"f-string without any placeholders\",\n    \"name\": \"f-string-missing-placeholders\",\n    \"noqa_row\": 40,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/f-string-missing-placeholders\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"BLE001\",\n    \"end_location\": {\n      \"column\": 21,\n      \"row\": 15\n    },\n    \"filename\": \"/tmp/tmprysje2zw/src/code_broker/tools.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 12,\n      \"row\": 15\n    },\n    \"message\": \"Do not catch blind exception: `Exception`\",\n    \"name\": \"blind-except\",\n    \"noqa_row\": 15,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/blind-except\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"BLE001\",\n    \"end_location\": {\n      \"column\": 21,\n      \"row\": 55\n    },\n    \"filename\": \"/tmp/tmprysje2zw/src/code_broker/tools.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 12,\n      \"row\": 55\n    },\n    \"message\": \"Do not catch blind exception: `Exception`\",\n    \"name\": \"blind-except\",\n    \"noqa_row\": 55,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/blind-except\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"BLE001\",\n    \"end_location\": {\n      \"column\": 21,\n      \"row\": 67\n    },\n    \"filename\": \"/tmp/tmprysje2zw/src/code_broker/tools.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 12,\n      \"row\": 67\n    },\n    \"message\": \"Do not catch blind exception: `Exception`\",\n    \"name\": \"blind-except\",\n    \"noqa_row\": 67,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/blind-except\"\n  }\n]",
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"BLE001\",\n    \"end_location\": {\n      \"column\": 21,\n      \"row\": 15\n    },\n    \"filename\": \"/tmp/tmpbwkw2br5/src/code_broker/tools.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 12,\n      \"row\": 15\n    },\n    \"message\": \"Do not catch blind exception: `Exception`\",\n    \"name\": \"blind-except\",\n    \"noqa_row\": 15,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/blind-except\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"BLE001\",\n    \"end_location\": {\n      \"column\": 21,\n      \"row\": 55\n    },\n    \"filename\": \"/tmp/tmpbwkw2br5/src/code_broker/tools.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 12,\n      \"row\": 55\n    },\n    \"message\": \"Do not catch blind exception: `Exception`\",\n    \"name\": \"blind-except\",\n    \"noqa_row\": 55,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/blind-except\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"BLE001\",\n    \"end_location\": {\n      \"column\": 21,\n      \"row\": 67\n    },\n    \"filename\": \"/tmp/tmpbwkw2br5/src/code_broker/tools.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 12,\n      \"row\": 67\n    },\n    \"message\": \"Do not catch blind exception: `Exception`\",\n    \"name\": \"blind-except\",\n    \"noqa_row\": 67,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/blind-except\"\n  }\n]",
   "ruff_error": ""
 }

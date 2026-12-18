@@ -1,0 +1,106 @@
+{
+  "maintainability": {
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py": {
+      "mi": 74.12783445924144,
+      "rank": "A"
+    },
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_line.py": {
+      "mi": 75.90910164794055,
+      "rank": "A"
+    },
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/date_congestion.py": {
+      "mi": 87.75460809337339,
+      "rank": "A"
+    },
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion.py": {
+      "mi": 79.75076206170901,
+      "rank": "A"
+    },
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/time_congestion.py": {
+      "mi": 82.84214274878977,
+      "rank": "A"
+    }
+  },
+  "complexity": {
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_downsampled.py": [
+      {
+        "type": "function",
+        "rank": "A",
+        "name": "visualize_downsampled_congestion",
+        "lineno": 8,
+        "endline": 103,
+        "col_offset": 0,
+        "complexity": 4,
+        "closures": []
+      }
+    ],
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion_line.py": [
+      {
+        "type": "function",
+        "rank": "A",
+        "name": "visualize_full_range_congestion",
+        "lineno": 7,
+        "endline": 83,
+        "col_offset": 0,
+        "complexity": 3,
+        "closures": []
+      }
+    ],
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/date_congestion.py": [
+      {
+        "type": "function",
+        "rank": "A",
+        "name": "generate_date_congestion_plot",
+        "lineno": 14,
+        "endline": 93,
+        "col_offset": 0,
+        "complexity": 2,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "name": "main",
+        "lineno": 96,
+        "endline": 108,
+        "col_offset": 0,
+        "complexity": 2,
+        "closures": []
+      }
+    ],
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/visualize_congestion.py": [
+      {
+        "type": "function",
+        "rank": "A",
+        "name": "visualize_congestion",
+        "lineno": 12,
+        "endline": 79,
+        "col_offset": 0,
+        "complexity": 2,
+        "closures": []
+      }
+    ],
+    "/home/samer/Documents/competitions/Barbados_Traffic_Analysis_Challenge_dev/src/visualization/time_congestion.py": [
+      {
+        "type": "function",
+        "rank": "A",
+        "name": "main",
+        "lineno": 94,
+        "endline": 106,
+        "col_offset": 0,
+        "complexity": 2,
+        "closures": []
+      },
+      {
+        "type": "function",
+        "rank": "A",
+        "name": "generate_time_congestion_plot",
+        "lineno": 14,
+        "endline": 91,
+        "col_offset": 0,
+        "complexity": 1,
+        "closures": []
+      }
+    ]
+  }
+}

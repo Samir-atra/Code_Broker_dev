@@ -43,33 +43,33 @@ The score reflects clean, functional data-loading and plotting logic with proper
 The code is exceptionally readable, featuring clean descriptive variable names, comprehensive module-level docstrings, and clear function docstrings specifying arguments. Inline comments number the execution steps (e.g., `# 1. Load the dataset...`, `# 2. Calculate...`), making the execution flow very easy to follow.
 
 ### Maintainability
-Maintainability is hindered by significant code duplication. All six files repeat identical boilerplate logic for environment path resolution, directory creation (`PLOTS_DIR`), and file saving blocks inside their `if __name__ == "__main__":` guards. Refactoring this into a shared utility or helper module would significantly improve maintainability.
+Maintainability is hindered by significant code duplication. All six files repeat identical boilerplate blocks for path resolution, directory creation (`plots/`), and CSV loading with identical schema overrides. Refactoring these shared utilities into a common helper module or base script would vastly improve maintainability.
 
 ### Linting
-Unavailable: No static-analysis diagnostics are available in this experiment.
+Unavailable: No static-analysis diagnostics are available in this experiment. Based on manual inspection, imports are grouped cleanly, line lengths are reasonable, and PEP 8 conventions are generally respected.
 
 ### Unused Code
-There is no dead code, unreachable blocks, or unused imports. All imported modules (`polars`, `matplotlib.pyplot`, `seaborn`, `os`) are actively utilized within each script.
+There is no dead code or unreferenced imports. Every imported library (`polars`, `matplotlib.pyplot`, `seaborn`, `os`) is actively utilized across all scripts.
 
 ### Documentation/API
-Module docstrings explicitly document the purpose of each script and reference the BirdCLEF 2026 dataset context. Function docstrings detail arguments (`csv_path`, `output_path`). API usage for Polars, Matplotlib, and Seaborn follows standard idioms.
+Module docstrings clearly state the purpose of each script and reference the dataset context (BirdCLEF 2026). Function docstrings include descriptive summaries and `Args` sections. The internal API is simple and straightforward, though functions lack return type annotations (e.g., `-> None`).
 
 ### Best Practices
-The scripts follow several best practices, such as using Polars for fast tabular data handling, setting explicit schema overrides, using Seaborn themes (`sns.set_theme(style="whitegrid")`), and applying `plt.tight_layout()` to prevent label clipping. Areas for improvement include avoiding boilerplate duplication across scripts and refactoring data handling to pass dataframes directly to plotting libraries instead of converting to lists.
+The scripts follow several best practices, such as using modern high-performance data tools (Polars), setting explicit schema overrides, separating data ingestion from plotting logic, and implementing robust environment-aware path fallbacks. However, executing plotting logic directly within `if __name__ == "__main__":` blocks across six separate files without a centralized configuration or pipeline orchestrator falls short of robust software engineering best practices for machine learning projects.
 
 ### Overall Style Score
 **80 / 100**
-The score rewards clean docstrings, descriptive naming, and consistent structural formatting. Points are deducted for the extensive boilerplate code duplicated across all six files.
+The codebase exhibits high readability, good docstrings, and clean formatting. Points are docked due to heavy code duplication across files and the absence of a shared utility module.
 
 ## 4. Suggested Improvements
 ### Functionality & Correctness
-- **Pass DataFrames Directly**: Instead of calling `.to_list()` on Polars series (e.g., `class_counts["primary_label"].to_list()`), pass the Polars dataframe or series directly into Seaborn where supported, or convert to Pandas/NumPy natively if required by the plotting backend, reducing redundant memory allocations.
-- **Null Handling for Categoricals**: Ensure that categorical aggregation columns (`primary_label`, `class_name`, `common_name`, `scientific_name`) explicitly drop null values prior to group-by operations, similar to the latitude/longitude scripts, to prevent unexpected groupings or plotting errors if missing metadata exists.
+- Avoid unnecessary `.to_list()` conversions when passing data to Seaborn; modern Seaborn versions natively accept Polars series or DataFrames, reducing memory overhead and preserving native types.
+- Add return type annotations to all functions (e.g., `-> None`) to strictly adhere to type-hinting best practices.
 
 ### Code Style & Quality
-- **Extract Shared Utilities**: Create a shared utility module (e.g., `utils.py`) containing the base directory resolution, environment path fallback logic, and output directory creation to eliminate the duplicated `if __name__ == "__main__":` boilerplate across all scripts.
-- **Consolidate Plotting Logic**: Consider parameterizing a generalized plotting function (e.g., `plot_distribution(csv_path, group_col, output_path, ...)`) rather than maintaining six separate script files with nearly identical structural pipelines.
+- Extract the duplicated path resolution logic, directory creation checks, and CSV loading boilerplate into a shared utility module (e.g., `utils.py` or a base plotting helper) to eliminate code duplication across the repository.
+- Parameterize plot generation parameters (such as figure dimensions, color palettes, and rotation angles) into configuration dictionaries or function arguments rather than hardcoding them inside each script.
 
 ### Best Practices
-- **Add Unit Tests**: Implement a test suite using `pytest` with mock CSV data to verify that plotting functions execute successfully and generate output files without errors.
-- **Optimize Categorical Visualizations**: For high-cardinality plots (such as `common_name_distribution.py` and `scientific_name_distribution.py`), implement top-$N$ filtering (e.g., top 50 species) rather than plotting hundreds of categories on a 30-inch-wide canvas, which results in illegible axis crowding and bloated image sizes.
+- Introduce unit tests (using `pytest`) with mock dataframes to validate that plotting functions execute successfully and output files are generated without raising exceptions.
+- Restructure the repository into a structured pipeline or CLI entrypoint (using tools like Typer or argparse) rather than relying on multiple standalone execution scripts run independently.

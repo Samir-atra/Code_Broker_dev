@@ -1,15 +1,34 @@
 {
-  "target": "/tmp/tmpd4gc3c9v/src/code_broker/agents.py",
+  "target": "/tmp/tmpn64q0vjt/src/code_broker",
   "selected_rules": [
     "D"
   ],
   "ruff_exit_code": 1,
-  "violation_count": 1,
+  "violation_count": 14,
   "rule_counts": {
-    "D": 1
+    "D": 14
   },
-  "ruff_score": 95.0,
+  "ruff_score": 30.0,
   "findings": [
+    {
+      "cell": null,
+      "code": "D104",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/__init__.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public package",
+      "name": "undocumented-public-package",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-package"
+    },
     {
       "cell": null,
       "code": "D100",
@@ -17,7 +36,7 @@
         "column": 1,
         "row": 1
       },
-      "filename": "/tmp/tmpd4gc3c9v/src/code_broker/agents.py",
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/agents.py",
       "fix": null,
       "location": {
         "column": 1,
@@ -28,8 +47,268 @@
       "noqa_row": 1,
       "severity": "error",
       "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    },
+    {
+      "cell": null,
+      "code": "D100",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/config.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public module",
+      "name": "undocumented-public-module",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 80,
+        "row": 6
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/config.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 6
+      },
+      "message": "First line of docstring should be in imperative mood: \"Initializes the Google ADK environment with required API credentials.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 6,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D100",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/main.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public module",
+      "name": "undocumented-public-module",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    },
+    {
+      "cell": null,
+      "code": "D202",
+      "end_location": {
+        "column": 64,
+        "row": 13
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/main.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 5,
+              "row": 14
+            },
+            "location": {
+              "column": 64,
+              "row": 13
+            }
+          }
+        ],
+        "message": "Remove blank line(s) after function docstring"
+      },
+      "location": {
+        "column": 5,
+        "row": 13
+      },
+      "message": "No blank lines allowed after function docstring (found 1)",
+      "name": "blank-line-after-function",
+      "noqa_row": 13,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/blank-line-after-function"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 64,
+        "row": 13
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/main.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 13
+      },
+      "message": "First line of docstring should be in imperative mood: \"Main execution function for code assessment workflow.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 13,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D103",
+      "end_location": {
+        "column": 9,
+        "row": 66
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/main.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 66
+      },
+      "message": "Missing docstring in public function",
+      "name": "undocumented-public-function",
+      "noqa_row": 66,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+    },
+    {
+      "cell": null,
+      "code": "D100",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/report.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public module",
+      "name": "undocumented-public-module",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    },
+    {
+      "cell": null,
+      "code": "D202",
+      "end_location": {
+        "column": 72,
+        "row": 5
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/report.py",
+      "fix": {
+        "applicability": "safe",
+        "edits": [
+          {
+            "content": "",
+            "end_location": {
+              "column": 5,
+              "row": 6
+            },
+            "location": {
+              "column": 72,
+              "row": 5
+            }
+          }
+        ],
+        "message": "Remove blank line(s) after function docstring"
+      },
+      "location": {
+        "column": 5,
+        "row": 5
+      },
+      "message": "No blank lines allowed after function docstring (found 1)",
+      "name": "blank-line-after-function",
+      "noqa_row": 5,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/blank-line-after-function"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 72,
+        "row": 5
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/report.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 5
+      },
+      "message": "First line of docstring should be in imperative mood: \"Converts markdown report to styled HTML and opens in browser.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 5,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D100",
+      "end_location": {
+        "column": 1,
+        "row": 1
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/tools.py",
+      "fix": null,
+      "location": {
+        "column": 1,
+        "row": 1
+      },
+      "message": "Missing docstring in public module",
+      "name": "undocumented-public-module",
+      "noqa_row": 1,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/undocumented-public-module"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 62,
+        "row": 9
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/tools.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 9
+      },
+      "message": "First line of docstring should be in imperative mood: \"Reads and returns file content with error handling.\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 9,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
+    },
+    {
+      "cell": null,
+      "code": "D401",
+      "end_location": {
+        "column": 60,
+        "row": 71
+      },
+      "filename": "/tmp/tmpn64q0vjt/src/code_broker/tools.py",
+      "fix": null,
+      "location": {
+        "column": 5,
+        "row": 71
+      },
+      "message": "First line of docstring should be in imperative mood: \"Runs pylint and returns a quality score (0-100%).\"",
+      "name": "non-imperative-mood",
+      "noqa_row": 71,
+      "severity": "error",
+      "url": "https://docs.astral.sh/ruff/rules/non-imperative-mood"
     }
   ],
-  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpd4gc3c9v/src/code_broker/agents.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  }\n]",
+  "ruff_output": "[\n  {\n    \"cell\": null,\n    \"code\": \"D104\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/__init__.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public package\",\n    \"name\": \"undocumented-public-package\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-package\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/agents.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/config.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 80,\n      \"row\": 6\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/config.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 6\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Initializes the Google ADK environment with required API credentials.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 6,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/main.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D202\",\n    \"end_location\": {\n      \"column\": 64,\n      \"row\": 13\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/main.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 14\n          },\n          \"location\": {\n            \"column\": 64,\n            \"row\": 13\n          }\n        }\n      ],\n      \"message\": \"Remove blank line(s) after function docstring\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 13\n    },\n    \"message\": \"No blank lines allowed after function docstring (found 1)\",\n    \"name\": \"blank-line-after-function\",\n    \"noqa_row\": 13,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/blank-line-after-function\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 64,\n      \"row\": 13\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/main.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 13\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Main execution function for code assessment workflow.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 13,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D103\",\n    \"end_location\": {\n      \"column\": 9,\n      \"row\": 66\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/main.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 66\n    },\n    \"message\": \"Missing docstring in public function\",\n    \"name\": \"undocumented-public-function\",\n    \"noqa_row\": 66,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-function\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/report.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D202\",\n    \"end_location\": {\n      \"column\": 72,\n      \"row\": 5\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/report.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 5,\n            \"row\": 6\n          },\n          \"location\": {\n            \"column\": 72,\n            \"row\": 5\n          }\n        }\n      ],\n      \"message\": \"Remove blank line(s) after function docstring\"\n    },\n    \"location\": {\n      \"column\": 5,\n      \"row\": 5\n    },\n    \"message\": \"No blank lines allowed after function docstring (found 1)\",\n    \"name\": \"blank-line-after-function\",\n    \"noqa_row\": 5,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/blank-line-after-function\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 72,\n      \"row\": 5\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/report.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 5\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Converts markdown report to styled HTML and opens in browser.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 5,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D100\",\n    \"end_location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/tools.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Missing docstring in public module\",\n    \"name\": \"undocumented-public-module\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/undocumented-public-module\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 62,\n      \"row\": 9\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/tools.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 9\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Reads and returns file content with error handling.\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 9,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"D401\",\n    \"end_location\": {\n      \"column\": 60,\n      \"row\": 71\n    },\n    \"filename\": \"/tmp/tmpn64q0vjt/src/code_broker/tools.py\",\n    \"fix\": null,\n    \"location\": {\n      \"column\": 5,\n      \"row\": 71\n    },\n    \"message\": \"First line of docstring should be in imperative mood: \\\"Runs pylint and returns a quality score (0-100%).\\\"\",\n    \"name\": \"non-imperative-mood\",\n    \"noqa_row\": 71,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/non-imperative-mood\"\n  }\n]",
   "ruff_error": "\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`incorrect-blank-line-before-class` (D203) and `blank-line-before-class` (D211) are incompatible. Ignoring `incorrect-blank-line-before-class`.\u001b[0m\n\u001b[1;33mwarning\u001b[0m\u001b[1m:\u001b[0m \u001b[1m`multi-line-summary-first-line` (D212) and `multi-line-summary-second-line` (D213) are incompatible. Ignoring `multi-line-summary-second-line`.\u001b[0m\n"
 }
