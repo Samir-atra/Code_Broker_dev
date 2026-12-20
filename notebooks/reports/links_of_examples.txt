@@ -1,0 +1,6 @@
+Code_Broker_dev/src/llm_adk_agent_module.py: https://github.com/Samir-atra/Code_Broker_dev.git
+Code_Broker_dev/src/issues_example.py: https://github.com/Samir-atra/Code_Broker_dev.git
+Bird_CLEF_dev/src/analytics: https://github.com/Samir-atra/Bird_CLEF_dev.git
+Barbados_Traffic_Analysis_Challenge_dev/src/visualization: https://github.com/Samir-atra/Barbados_Traffic_Analysis_Challenge_dev.git
+Code_Broker_pkg: https://github.com/Samir-atra/Code_broker_pkg.git
+MCP_server: https://github.com/Samir-atra/MCP_server.git
